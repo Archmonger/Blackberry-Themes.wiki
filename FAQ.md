@@ -1,10 +1,22 @@
 ### How do I use Blackberry Themes?<br/>
 Installation instructions for Blackberry Flat can be found [here](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat).
 
+### Where are the screenshots?<br/>
+Images are available within the [Screenshots](https://github.com/Archmonger/Blackberry-Themes/tree/master/Screenshots) folder.<br/>
+
 ### What is "in Organizr"?<br/>
 Most themes come in a In Organizr variant, which allows them to seemlessly fit in to their corresponding Organizr theme (ex. `bbf_organizr.css` and `bbf_organizr_on_top_of_burry.css`) which makes them appear as if they are not an iFramed web application. This is accomplished by removing logos, modifying the navbar to a smaller size, optimizing the interface for SSO usage (if supported by Organizr), as well as other miscellaneous in-site tweaks depending on the specific service.<br/>
 On occasion, functionality may be removed in order to maintain theme consistency and be optimized for Organizr SSO in an iFrame. For example in the case of Ombi, this can be seen with the removal of the login screen's rotating backgrounds, smaller navbar, deletion of the loading bar, removal of the current user's username, and removal of the log out menu.<br/>
 In contrast, non-"In Organizr" versions do not remove any UI elements or features, and simply focus on visually theming the page for more typical applications.<br/>
+
+### What does Blackberry Flat Plex do?<br/>
+While most Blackberry Flat themes aim to plexify the user interface, that would be irrational in the case of Blackberry Flat Plex. The focus of BBF Plex is to clean up clutter from within the Plex UI, modify the navbar to better fit BBF, and create a functional mobile site.<br/>
+
+### Where can I make theme and icon requests?<br/>
+Requests can be made through [Feathub](https://feathub.com/Archmonger/Blackberry-Flat)! <br/>
+
+### Can I make my own BBF icons for Organizr?<br/>
+A photoshop document file (PSD) is provided for users who wish to make their own icons, as opposed to requesting for an icon to be created on [Feathub](https://feathub.com/Archmonger/Blackberry-Flat). This can be found in the Blackberry Flat repository's [Extras](https://github.com/Archmonger/Blackberry-Themes/tree/master/Extras) folder.<br/>
 
 ### My subfilter is set up exactly as shown, but themes are not working!<br/>
 Subfilter will not function while [gzip is enabled](https://til.hashrocket.com/posts/7ktzgumkmp-subfilter-proxypass-requires-no-gzip-encoding). Please confirm whether or not gzip is enabled within nginx. If so, disable gzip.<br/>
@@ -16,15 +28,3 @@ Deluge on Windows currently has issues with reverse proxies. It is recommended t
 
 ### My non-subfilter related themes are not working?<br/>
 Please clear browser cache. If using Cloudflare, also clear Cloudflare cache.<br/>
-
-### What does Blackberry Flat Plex do?<br/>
-While most Blackberry Flat themes aim to plexify the user interface, that would be irrational in the case of Blackberry Flat Plex. The focus of BBF Plex is to clean up clutter from within the Plex UI, modify the navbar to better fit BBF, and create a functional mobile site.<br/>
-
-### Where can I make theme and icon requests?<br/>
-Requests can be made through [Feathub](https://feathub.com/Archmonger/Blackberry-Flat)! <br/>
-
-### Where are the screenshots?<br/>
-Images are available within the [Screenshots](https://github.com/Archmonger/Blackberry-Themes/tree/master/Screenshots) folder.<br/>
-
-### Can I make my own BBF icons for Organizr?<br/>
-A photoshop document file (PSD) is provided for users who wish to make their own icons, as opposed to requesting for an icon to be created on [Feathub](https://feathub.com/Archmonger/Blackberry-Flat). This can be found in the Blackberry Flat repository's [Extras](https://github.com/Archmonger/Blackberry-Themes/tree/master/Extras) folder.<br/>
