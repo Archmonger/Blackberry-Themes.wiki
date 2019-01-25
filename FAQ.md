@@ -6,8 +6,10 @@ Most themes come in a In Organizr variant, which allows them to seemlessly fit i
 On occasion, functionality may be removed in order to maintain theme consistency and be optimized for Organizr SSO in an iFrame. For example in the case of Ombi, this can be seen with the removal of the login screen's rotating backgrounds, smaller navbar, deletion of the loading bar, removal of the current user's username, and removal of the log out menu.<br/>
 In contrast, non-"In Organizr" versions do not remove any UI elements or features, and simply focus on visually theming the page for more typical applications.<br/>
 
-### My subfilter is set up exactly as above, but themes are not working?<br/>
+### My subfilter is set up exactly as shown, but themes are not working!<br/>
 Subfilter will not function while [gzip is enabled](https://til.hashrocket.com/posts/7ktzgumkmp-subfilter-proxypass-requires-no-gzip-encoding). Please confirm whether or not gzip is enabled within nginx. If so, disable gzip.<br/>
+
+If you cannot seem to figure out installation, visit us on [Discord](https://discord.gg/sfjkDaM) and make a post the `#Support` channel!
 
 _Special note to Deluge users when subdir reverse proxying on a Windows host machine:_ <br/>
 Deluge on Windows currently has issues with reverse proxies. It is recommended that you move Deluge to a subdomain and use subfilter as demonstrated in the [installation instructions](https://github.com/Archmonger/Blackberry-Themes#non-integrated-themes). If you wish to keep deluge on your domains subdir, you will need to copy the code found in your desired CSS file to the end of deluge's default CSS file. This can be found in `C:\Program Files (x86)\Deluge\deluge-1.3.15-py2.7.egg\deluge\ui\web\css`. <br/>
