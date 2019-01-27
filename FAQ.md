@@ -13,7 +13,7 @@ In contrast, non-"In Organizr" versions do not remove any UI elements or feature
 While most Blackberry Flat themes aim to plexify the user interface, that would be irrational in the case of Blackberry Flat Plex. The focus of BBF Plex is to clean up clutter from within the Plex UI, modify the navbar to better fit BBF, and create a functional mobile site.<br/>
 
 ### Where can I make theme and icon requests?<br/>
-Requests can be made through [Feathub](https://feathub.com/Archmonger/Blackberry-Flat)! <br/>
+Requests can be made through [Feathub](https://feathub.com/Archmonger/Blackberry-Themes)! <br/>
 
 ### Can I make my own BBF icons for Organizr?<br/>
 A photoshop document file (PSD) is provided for users who wish to make their own icons, as opposed to requesting for an icon to be created on [Feathub](https://feathub.com/Archmonger/Blackberry-Flat). This can be found in the Blackberry Flat repository's [Extras](https://github.com/Archmonger/Blackberry-Themes/tree/master/Extras) folder.<br/>
