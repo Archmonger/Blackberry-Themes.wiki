@@ -21,7 +21,7 @@ Requests can be made through [Feathub](https://feathub.com/Archmonger/Blackberry
 A photoshop document file (PSD) is provided for users who wish to make their own icons, as opposed to requesting for an icon to be created on [Feathub](https://feathub.com/Archmonger/Blackberry-Flat). This can be found in the Blackberry Flat repository's [Extras](https://github.com/Archmonger/Blackberry-Themes/tree/master/Extras) folder.<br/>
 
 ### My subfilter is set up exactly as shown, but themes are not working!<br/>
-Subfilter will not function while [gzip is enabled](https://til.hashrocket.com/posts/7ktzgumkmp-subfilter-proxypass-requires-no-gzip-encoding). Please confirm whether or not gzip is enabled within nginx. If so, disable gzip.<br/>
+Users have reported that subfilter will not function while [gzip is enabled](https://til.hashrocket.com/posts/7ktzgumkmp-subfilter-proxypass-requires-no-gzip-encoding). Please confirm whether or not gzip is enabled within nginx. If so, attempt disabling gzip and refresh your nginx configuration.<br/>
 
 If you cannot seem to figure out installation, visit us on [Discord](https://discord.gg/sfjkDaM) and make a post the `#Support` channel!
 
