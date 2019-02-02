@@ -6,7 +6,9 @@ Images are available within the [Screenshots](https://github.com/Archmonger/Blac
 
 ### What is "in Organizr"?<br/>
 Most themes come in a In Organizr variant, which allows them to seemlessly fit in to their corresponding Organizr theme (ex. `bbf_organizr.css` or `bbf_organizr_on_top_of_burry.css`). When using these themes together, the result is the service will appear as if it is not an iFramed web application. This is accomplished by removing logos, modifying the navbar to a smaller size, optimizing the interface for SSO usage (if supported by Organizr), as well as other miscellaneous in-site tweaks depending on the specific service.<br/>
+
 On occasion, functionality may be removed in order to maintain visual consistency and be optimized for Organizr SSO in an iFrame. For example in the case of Ombi, this can be seen with the removal of the login screen's rotating backgrounds, smaller navbar, deletion of the loading bar, removal of the current user's username, and removal of the log out menu.<br/>
+
 In contrast, non-"In Organizr" versions do not remove any UI elements or features, and simply focus on visually theming the page for more typical applications.<br/>
 
 ### What does Blackberry Flat Plex do?<br/>
