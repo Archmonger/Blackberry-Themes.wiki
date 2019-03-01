@@ -1,5 +1,5 @@
 ### [Non-Integrated Themes](http://nginx.org/en/docs/http/ngx_http_sub_module.html)<br/>
-#### [Plex](https://www.plex.tv/), [Synclounge](https://github.com/samcm/synclounge), [Deluge](https://deluge-torrent.org/), [Jackett](https://github.com/Jackett/Jackett), [Tautulli](https://tautulli.com/)<br/>
+#### [Plex](https://www.plex.tv/), [Synclounge](https://github.com/samcm/synclounge), [Deluge](https://deluge-torrent.org/), [Jackett](https://github.com/Jackett/Jackett), [Tautulli](https://tautulli.com/), [Filebrowser](https://filebrowser.github.io/)<br/>
 For services that don't allow native CSS themes you must use [Nginx](https://nginx.org/en/download.html) to run these services behind a reverse proxy, then edit your configuration to inject CSS. This can be accomplished with sub_filter (http_sub_module). Replace the `XXXXX` with the name of the web application you are using. If using Organizr, change `bbf_XXXXX.css` to `bbf_XXXXX_in_organizr.css`.<br/>
 ```
 proxy_set_header Accept-Encoding "";
@@ -12,34 +12,20 @@ sub_filter_once on;
 
 _Note: Make sure to have Settings > Configuration > Customization > Preset Themes set to `Please Select` (disabled)._<br/>
 
-### [Filebrowser](https://filebrowser.github.io/)<br/>
-1) Navigate to Settings > Profile Settings > Custom Stylesheet.<br/>
-2) Paste in `@import "https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/bbf_filebrowser.css";` at the **top** of the text box. If using Organizr, change `bbf_filebrowser.css` to `bbf_filebrowser_in_organizr.css`.<br/>
-
 ### [Organizr V2](https://github.com/causefx/Organizr)
 1) Navigate to Settings > Customize > Custom CSS.<br/>
-2) Paste in `@import "https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/bbf_organizr.css";` at the **top** of the text box.<br/>
+2) Paste in `@import "https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/bbf_organizr.css";` at the **top** of the text box. Optionally, change `bbf_organizr.css` to `bbf_organizr_minimal_edition.css` depending on stylistic preference.<br/>
 3) Navigate to Settings > Customize > Colors and Themes.<br/>
 4) Ensure Theme is set to `Organizr` and Style is set to `Dark`.<br/>
 
-**_Optional:_ Better Styling**<br/>
+**_Optional:_ Better Visual Styling**<br/>
 1) Navigate to Settings > Customize > Login Page.<br/>
 2) Enable `Minimal Login Screen`.<br/>
 3) Navigate to Settings > Customize > Options.<br/>
 4) Enable `Alternate Homepage Titles`.<br/>
 5) Navigate to Settings > Customize > Notifications.<br/>
 6) Change type to `lzi`.<br/>
-7) Consider using [BBF Organizr Custom Icons](https://github.com/Archmonger/Blackberry-Themes#organizr-custom-icons).
-
-### [Organizr V2 On Top of Burry](https://github.com/Burry/organizr-v2-plex-theme)<br/>
-1) Navigate to Settings > Customize > Marketplace.<br/>
-2) Install `Plex Theme` by Grant Burry.<br/>
-3) Navigate to Settings > Customize > Colors & Themes > Theme.<br/>
-4) Select `Plex`.<br/>
-5) Navigate to Settings > Customize > Custom CSS.<br/>
-6) Paste in `@import "https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/bbf_organizr_on_top_of_burry.css";` at the **top** of the text box. <br/>
-
-_Note: Make sure NOT to change i=40 to i=60, as Burry recommends. If you have done so already, please revert. Docker users must use `organizrtools/organizr-v2:latest` and install Burry's theme from the marketplace._<br/>
+7) Consider using [BBF Organizr Custom Icons](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat#organizr-custom-icons).
 
 ### [Organizr](https://github.com/causefx/Organizr) [Custom Icons](https://github.com/Archmonger/Blackberry-Themes/tree/master/Icons)<br/>
 1) Navigate to Settings > Tab Editor > Tabs<br/>
