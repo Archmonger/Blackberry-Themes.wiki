@@ -19,7 +19,7 @@ server {
     proxy_set_header X-Forwarded-Proto https;
     proxy_redirect  http://  $scheme://;
 
-    #This enables nginx subfilter and applies the theme bbf_deluge_webui_in_organizr.css
+    #This enables nginx subfilter and applies the theme BBF Deluge WebUI in Organizr
     proxy_set_header Accept-Encoding "";
     sub_filter '</head>' '<link rel="stylesheet" type="text/css" href="https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/bbf_deluge_webui_in_organizr.css"></head>';
     sub_filter_once on;
