@@ -1,4 +1,4 @@
-This is a generic nginx server block with SSL encryption that you can use for reference when creating your reverse proxies.
+This is a sample nginx server block for running Deluge behind a reverse proxy on a subdomain with SSL encryption. You can use this for reference when creating your own configuration file.
 ```  
 server {
   #Listen on port 443 (SSL) for the subdomain deluge
