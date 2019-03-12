@@ -11,15 +11,17 @@ server {
   ssl_certificate_key /config/nginx/ssl/cert.key;
 
   location / {
-    #These lines are for a standard reverse proxy for Deluge on 192.168.86.150
+    #Pass Deluge through a reverse proxy
     proxy_pass http://192.168.86.150:8112;
+
+    #Ensure the standard Nginx headers and settings are set for a reverse proxy configuration
     proxy_set_header Host $host:$server_port;
     proxy_set_header X-Real-IP $remote_addr;
     proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
     proxy_set_header X-Forwarded-Proto https;
     proxy_redirect  http://  $scheme://;
 
-    #This enables nginx subfilter and applies the theme BBF Deluge WebUI in Organizr
+    #Enable nginx subfilter and apply the theme BBF Deluge WebUI in Organizr
     proxy_set_header Accept-Encoding "";
     sub_filter '</head>' '<link rel="stylesheet" type="text/css" href="https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/bbf_deluge_webui_in_organizr.css"></head>';
     sub_filter_once on;
