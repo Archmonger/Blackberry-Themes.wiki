@@ -1,7 +1,7 @@
 This is a generic nginx server block with SSL encryption that you can use for reference when creating your reverse proxies.
 ```  
 server {
-  #Listen on port 443 for the subdomain deluge
+  #Listen on port 443 (SSL) for the subdomain deluge
   listen 443;
   server_name deluge.mydomain.com;
 
