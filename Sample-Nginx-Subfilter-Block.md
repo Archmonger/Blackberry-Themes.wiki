@@ -14,7 +14,8 @@ server {
     #Pass Deluge through a reverse proxy
     proxy_pass http://192.168.86.150:8112;
 
-    #Ensure the standard Nginx headers and settings are set for a reverse proxy configuration
+    #Ensure the standard HTTP headers and Nginx settings are set.
+    #This is standard across all reverse proxy configurations.
     proxy_set_header Host $host:$server_port;
     proxy_set_header X-Real-IP $remote_addr;
     proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
