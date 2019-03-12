@@ -18,15 +18,15 @@ _Note: Make sure to have Settings > Configuration > Customization > Preset Theme
 2) Paste in `@import "https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/bbf_organizr.css";` at the **top** of the text box. Optionally, change `bbf_organizr.css` to `bbf_organizr_minimal_edition.css` depending on stylistic preference.<br/>
 3) Navigate to Settings > Customize > Colors and Themes.<br/>
 4) Ensure Theme is set to `Organizr` and Style is set to `Dark`.<br/>
+5) Navigate to Settings > Customize > Notifications.<br/>
+6) Change type to `lzi`.<br/>
 
 **_Optional:_ Better Visual Styling**<br/>
 1) Navigate to Settings > Customize > Login Page.<br/>
 2) Enable `Minimal Login Screen`.<br/>
 3) Navigate to Settings > Customize > Options.<br/>
 4) Enable `Alternate Homepage Titles`.<br/>
-5) Navigate to Settings > Customize > Notifications.<br/>
-6) Change type to `lzi`.<br/>
-7) Consider using [BBF Organizr Custom Icons](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat#organizr-custom-icons).
+5) Consider using [BBF Organizr Custom Icons](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat#organizr-custom-icons).
 
 ### [Organizr](https://github.com/causefx/Organizr) [Custom Icons](https://github.com/Archmonger/Blackberry-Themes/tree/master/Icons)<br/>
 1) Navigate to Settings > Tab Editor > Tabs<br/>
