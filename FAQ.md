@@ -1,5 +1,5 @@
 ### How do I use Blackberry Themes?<br/>
-Installation instructions for Blackberry Flat can be found [here](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat).
+You can click on an install button on theme within the readme to view installation instructions, which will lead you to the corresponding Wiki page. For example, installation instructions for Blackberry Flat can be found [here](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat).
 
 ### Where are the screenshots?<br/>
 Images are available within the [Screenshots](https://github.com/Archmonger/Blackberry-Themes/tree/master/Screenshots) folder.<br/>
