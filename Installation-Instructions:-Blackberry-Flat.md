@@ -1,5 +1,5 @@
 ### [Non-Integrated Themes](http://nginx.org/en/docs/http/ngx_http_sub_module.html)<br/>
-#### [Plex](https://www.plex.tv/), [Synclounge](https://github.com/samcm/synclounge), [Deluge](https://deluge-torrent.org/), [Jackett](https://github.com/Jackett/Jackett), [Tautulli](https://tautulli.com/), [Filebrowser](https://filebrowser.github.io/)<br/>
+#### [Synclounge](https://github.com/samcm/synclounge), [Deluge](https://deluge-torrent.org/), [Jackett](https://github.com/Jackett/Jackett), [Tautulli](https://tautulli.com/), [Filebrowser](https://filebrowser.github.io/)<br/>
 For services that don't allow native CSS themes you must use [Nginx](https://nginx.org/en/download.html) to run these services behind a reverse proxy, then edit your configuration to inject CSS. This can be accomplished with subfilter (http_sub_module). Replace the `XXXXX` with the name of the web application you are using. If using the web app within Organizr, change `bbf_XXXXX.css` to `bbf_XXXXX_in_organizr.css`.<br/>
 ```
 proxy_set_header Accept-Encoding "";
@@ -7,6 +7,17 @@ sub_filter '</head>' '<link rel="stylesheet" type="text/css" href="https://archm
 sub_filter_once on;
 ```
 If you wish to see a sample Nginx server block for reference, [click here](https://github.com/Archmonger/Blackberry-Themes/wiki/Sample-Nginx-Subfilter-Block).
+
+### [Plex](https://www.plex.tv/)
+Follow the instructions under [Non-Integrated Themes](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat#non-integrated-themes).<br/>
+
+**_Optional:_ Better Visual Styling**<br/>
+* Set up Organizr SSO for Plex and Ombi. 
+* Ensure no tabs are set up as "Splash" (Settings > Tab Editor > Tabs). 
+* Utilize the Organizr homepage as a dedicated calendar tab with Plex Now Playing underneath the calendar (Settings > Tab Editor > Homepage Items). 
+* Ensure that Plex Back-end authentication is turned on, and do not use Plex oAuth due to stylistic purposes and ease of use (Settings > System Settings > Main > Authentication > Authentication Backend).
+* If you consider adding more elements to the homepage, consider making them only viewable by Co-Admins or Admins. This is to avoid unnecessary duplication of user-viewable data (ex. Recently added on both the Plex tab and Calendar tab).
+
 ### [Ombi](https://github.com/tidusjar/Ombi)<br/>
 1) Navigate to Settings > Configuration > Customization > Custom CSS.<br/>
 2) Paste in `@import "https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/bbf_ombi.css";`. If using Organizr, change `bbf_ombi.css` to `bbf_ombi_in_organizr.css`.<br/>
@@ -22,11 +33,9 @@ _Note: Make sure to have Settings > Configuration > Customization > Preset Theme
 6) Change type to `lzi`.<br/>
 
 **_Optional:_ Better Visual Styling**<br/>
-1) Navigate to Settings > Customize > Login Page.<br/>
-2) Enable `Minimal Login Screen`.<br/>
-3) Navigate to Settings > Customize > Options.<br/>
-4) Enable `Alternate Homepage Titles`.<br/>
-5) Consider using [BBF Organizr Custom Icons](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat#organizr-custom-icons).
+* Enable `Minimal Login Screen` (Settings > Customize > Login Page).<br/>
+* Enable `Alternate Homepage Titles` (Settings > Customize > Options).<br/>
+* Consider using [BBF Organizr Custom Icons](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat#organizr-custom-icons).
 
 ### [Organizr](https://github.com/causefx/Organizr) [Custom Icons](https://github.com/Archmonger/Blackberry-Themes/tree/master/Icons)<br/>
 1) Navigate to Settings > Tab Editor > Tabs<br/>
