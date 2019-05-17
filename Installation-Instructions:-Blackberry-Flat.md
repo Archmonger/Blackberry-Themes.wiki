@@ -23,7 +23,7 @@ _Note: Make sure to have Settings > Configuration > Customization > Preset Theme
 6) Change type to `lzi`.<br/>
 
 **_Optional:_ Minimal Edition Tooltips**<br/>
-Note: By default, BBF Organizr Minimal Edition automatically prevents the sidenav from expanding on hover. In order to see tab names, it is recommended you follow these steps.
+_Note: By default, BBF Organizr Minimal Edition automatically prevents the sidenav from expanding on hover. In order to see tab names, it is recommended you follow these steps._
 1) Navigate to Settings > Customize > Custom Javascript
 2) Paste in `$.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/bbf_organizr_minimal_edition_tooltips.js');`
 
