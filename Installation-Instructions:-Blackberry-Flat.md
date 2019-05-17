@@ -24,8 +24,8 @@ _Note: Make sure to have Settings > Configuration > Customization > Preset Theme
 
 **_Optional:_ Minimal Edition Tooltips**<br/>
 _Note: By default, BBF Organizr Minimal Edition automatically prevents the sidenav from expanding on hover. In order to see tab names, it is recommended you follow these steps._
-1) Navigate to Settings > Customize > Custom Javascript
-2) Paste in `$.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/bbf_organizr_minimal_edition_tooltips.js');`
+1) Navigate to Settings > Customize > Custom Javascript.
+2) Paste in `$.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/bbf_organizr_minimal_edition_tooltips.js');`.
 
 **_Optional:_ Better Visual Styling**<br/>
 * Enable `Minimal Login Screen` (Settings > Customize > Login Page).<br/>
@@ -51,7 +51,7 @@ _Note: By default, BBF Organizr Minimal Edition automatically prevents the siden
 *  **Radarr:** Coming soon.<br/>
 
 ### [Organizr](https://github.com/causefx/Organizr) [Custom Icons](https://github.com/Archmonger/Blackberry-Themes/tree/master/Icons)<br/>
-1) Navigate to Settings > Tab Editor > Tabs<br/>
+1) Navigate to Settings > Tab Editor > Tabs.<br/>
 2) On each individual tab, click `Edit`.<br/>
 3) For `Tab Image`, paste in `https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/Icons/bbf_XXXXX.png`. Replace the `XXXXX` with the name of the icon you are using, which can be found by looking through the [Icons](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes/Blackberry-Flat/Icons) folder. A preview image containing all icons is available within this repository's [Screenshots](https://github.com/Archmonger/Blackberry-Themes/blob/master/Screenshots) folder.<br/>
 
