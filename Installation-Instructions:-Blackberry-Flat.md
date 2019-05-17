@@ -22,6 +22,11 @@ _Note: Make sure to have Settings > Configuration > Customization > Preset Theme
 5) Navigate to Settings > Customize > Notifications.<br/>
 6) Change type to `lzi`.<br/>
 
+**_Optional:_ Minimal Edition Tooltips**<br/>
+Note: By default, BBF Organizr Minimal Edition automatically prevents the sidenav from expanding on hover. In order to see tab names, it is recommended you follow these steps.
+1) Navigate to Settings > Customize > Custom Javascript
+2) Paste in `$.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/bbf_organizr_minimal_edition_tooltips.js');`
+
 **_Optional:_ Better Visual Styling**<br/>
 * Enable `Minimal Login Screen` (Settings > Customize > Login Page).<br/>
 * Enable `Alternate Homepage Titles` (Settings > Customize > Options).<br/>
@@ -32,8 +37,8 @@ _Note: Make sure to have Settings > Configuration > Customization > Preset Theme
 * Ensure that Plex Back-end authentication is turned on, and do not use Plex oAuth due to stylistic purposes and ease of use (Settings > System Settings > Main > Authentication > Authentication Backend).
 * If you consider adding more elements to the homepage, consider making them only viewable by Co-Admins or Admins. This is to avoid unnecessary duplication of user-viewable data (ex. Recently added on both the Plex tab and Calendar tab).
 
-**_Optional:_ Recommended Setup**<br/>
-* **OrganizrV2:** Depending on stylistic preference, use either [BBF Organizr](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat#organizr-v2) or [BBF Organizr Minimal Edition](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat#organizr-v2).<br/>
+**Recommended Setup**<br/>
+* **OrganizrV2:** Depending on stylistic preference, use [BBF Organizr Minimal Edition](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat#organizr-v2).<br/>
 * **Plex:** Use [BBF Plex in Organizr](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat#non-integrated-themes). We recommend making this the first Organizr tab, and set it to be the default tab if the intention of your Organizr setup is to provide Plex library access. Have this tab be user viewable.<br/>
 * **Ombi:** Use [BBF Ombi in Organizr](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat#ombi). Have this tab be user viewable.<br/>
 * **Synclounge:** Use [BBF Synclounge in Organizr](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat#non-integrated-themes). Have this tab be user viewable.<br/>
