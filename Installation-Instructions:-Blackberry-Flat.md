@@ -1,4 +1,4 @@
-### [Non-Integrated Themes](http://nginx.org/en/docs/http/ngx_http_sub_module.html)<br/>
+### [Themes for Services without Theme Support](http://nginx.org/en/docs/http/ngx_http_sub_module.html)<br/>
 #### [Plex](https://www.plex.tv/), [Synclounge](https://github.com/samcm/synclounge), [Deluge](https://deluge-torrent.org/), [Jackett](https://github.com/Jackett/Jackett), [Tautulli](https://tautulli.com/), [Filebrowser](https://filebrowser.github.io/)<br/>
 For services that don't allow native CSS themes you must use [Nginx](https://nginx.org/en/download.html) to run these services behind a reverse proxy, then edit your configuration to inject CSS. This can be accomplished with subfilter (http_sub_module). Replace the `XXXXX` with the name of the web application you are using. If using the web app within Organizr, change `bbf_XXXXX.css` to `bbf_XXXXX_in_organizr.css`.<br/>
 ```
@@ -7,6 +7,8 @@ sub_filter '</head>' '<link rel="stylesheet" type="text/css" href="https://archm
 sub_filter_once on;
 ```
 If you wish to see a sample Nginx server block for reference, [click here](https://github.com/Archmonger/Blackberry-Themes/wiki/Sample-Nginx-Subfilter-Block).
+
+### [Themes for Services with Native Theme Support]()<br/>
 
 ### [Ombi](https://github.com/tidusjar/Ombi)<br/>
 1) Navigate to Settings > Configuration > Customization > Custom CSS.<br/>
@@ -33,7 +35,7 @@ _Note: By default, BBF Organizr Minimal Edition automatically prevents the siden
 * Consider using [BBF Organizr Custom Icons](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat#organizr-custom-icons).
 
 **_Optional:_ Recommended Configuration for User Ease-of-Use**<br/>
-* **Organizr V2:** Depending on stylistic preference, use [BBF Organizr Minimal Edition](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat#organizr-v2). Ensure that Plex Back-end authentication is turned on, and do not use Plex oAuth due to stylistic purposes and ease of use (Settings > System Settings > Main > Authentication > Authentication Backend). Have no tabs to be set up as "Splash" (Settings > Tab Editor > Tabs), since the splash screen is pretty pointless.<br/>
+* **Organizr V2:** Depending on stylistic preference, use [BBF Organizr Minimal Edition](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat#organizr-v2). Ensure that Plex Back-end authentication is turned on, and do not use Plex oAuth due to stylistic purposes and ease of use (Settings > System Settings > Main > Authentication > Authentication Backend). Have no tabs to be set up as "Splash" (Settings > Tab Editor > Tabs) since the splash screen is unneeded.<br/>
 * **Plex:** Use [BBF Plex in Organizr](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat#non-integrated-themes). We suggest making this the first Organizr tab, and naming it "Watch". We also suggest setting it to be the default tab. Have this tab be user viewable.<br/>
 * **Ombi:** Use [BBF Ombi in Organizr](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat#ombi). We suggest making this the second Organizr tab and naming it "Request". Have this tab be user viewable and configured with Organizr SSO.<br/>
 * **Synclounge:** Use [BBF Synclounge in Organizr](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat#non-integrated-themes). We suggest making this the third Organizr tab and naming it "Requests". Have this tab be user viewable.<br/>
