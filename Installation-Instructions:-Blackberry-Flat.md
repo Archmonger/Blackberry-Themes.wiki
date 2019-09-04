@@ -1,4 +1,4 @@
-### Themes for Services without Theme Support<br/>
+### Themes for Services _without_ Theme Support<br/>
 #### [Plex](https://www.plex.tv/), [Synclounge](https://github.com/samcm/synclounge), [Deluge](https://deluge-torrent.org/), [Jackett](https://github.com/Jackett/Jackett), [Tautulli](https://tautulli.com/), [Filebrowser](https://filebrowser.github.io/)<br/>
 For services that don't allow native CSS themes you must use [Nginx](https://nginx.org/en/download.html) to run these services behind a reverse proxy, then edit your configuration to inject CSS. This can be accomplished with subfilter (http_sub_module). Replace the `XXXXX` with the name of the web application you are using. If using the web app within Organizr, we suggest changing `bbf_XXXXX.css` to `bbf_XXXXX_in_organizr.css`.<br/>
 ```
@@ -10,7 +10,7 @@ If you wish to see a sample Nginx server block for reference, [click here](https
 
 ***
 
-### Themes for Services with Native Theme Support<br/>
+### Themes for Services _with_ Native Theme Support<br/>
 
 #### [Ombi](https://github.com/tidusjar/Ombi)<br/>
 1) Navigate to Settings > Configuration > Customization > Custom CSS.<br/>
