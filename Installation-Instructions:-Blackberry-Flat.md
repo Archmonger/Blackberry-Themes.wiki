@@ -8,26 +8,23 @@ sub_filter_once on;
 ```
 If you wish to see a sample Nginx server block for reference, [click here](https://github.com/Archmonger/Blackberry-Themes/wiki/Sample-Nginx-Subfilter-Block).
 
+***
+
 ### [Themes for Services with Native Theme Support]()<br/>
 
-### [Ombi](https://github.com/tidusjar/Ombi)<br/>
+#### [Ombi](https://github.com/tidusjar/Ombi)<br/>
 1) Navigate to Settings > Configuration > Customization > Custom CSS.<br/>
 2) Paste in `@import "https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/bbf_ombi.css";`. If using Organizr, change `bbf_ombi.css` to `bbf_ombi_in_organizr.css`.<br/>
 
 _Note: Make sure to have Settings > Configuration > Customization > Preset Themes set to `Please Select` (disabled)._<br/>
 
-### [Organizr V2](https://github.com/causefx/Organizr)
+#### [Organizr V2](https://github.com/causefx/Organizr)
 1) Navigate to Settings > Customize > Custom CSS.<br/>
 2) Paste in `@import "https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/bbf_organizr.css";` at the **top** of the text box. Optionally, change `bbf_organizr.css` to `bbf_organizr_minimal_edition.css` depending on stylistic preference.<br/>
 3) Navigate to Settings > Customize > Colors and Themes.<br/>
 4) Ensure Theme is set to `Organizr` and Style is set to `Dark`.<br/>
 5) Navigate to Settings > Customize > Notifications.<br/>
 6) Change type to `lzi`.<br/>
-
-**_Extras:_ Minimal Edition Tooltips**<br/>
-_Note: By default, BBF Organizr Minimal Edition automatically prevents the sidenav from expanding on hover. In order to see tab names, it is recommended you follow these steps._
-1) Navigate to Settings > Customize > Custom Javascript.
-2) Paste in `$.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/bbf_organizr_minimal_edition_tooltips.js');`.
 
 **_Optional:_ Suggestions for Better Visual Styling**<br/>
 * Enable `Minimal Login Screen` (Settings > Customize > Login Page).<br/>
@@ -52,7 +49,17 @@ _Note: By default, BBF Organizr Minimal Edition automatically prevents the siden
 2) On each individual tab, click `Edit`.<br/>
 3) For `Tab Image`, paste in `https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/Icons/bbf_XXXXX.png`. Replace the `XXXXX` with the name of the icon you are using, which can be found by looking through the [Icons](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes/Blackberry-Flat/Icons) folder. A preview image containing all icons is available within this repository's [Screenshots](https://github.com/Archmonger/Blackberry-Themes/blob/master/Screenshots) folder.<br/>
 
-**_Extras:_ Custom Icon for Sidenav Logout Button**<br/>
+***
+
+### Extras<br/>
+
+#### [Organizr Minimal Edition Tooltips](https://github.com/Archmonger/Blackberry-Themes/blob/master/Extras/bbf_organizr_minimal_edition_tooltips.js)<br/>
+_Note: By default, BBF Organizr Minimal Edition automatically prevents the sidenav from expanding on hover. In order to see tab names, it is recommended you follow these steps._
+1) Navigate to Settings > Customize > Custom Javascript.
+2) Paste in `$.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/bbf_organizr_minimal_edition_tooltips.js');`.
+
+#### [Organizr Stylized Icon for Sidenav Logout Button](https://github.com/Archmonger/Blackberry-Themes/blob/master/Extras/bbf_organizr_logout_button.css)<br/>
 _Note: By default, BBF Organizr Minimal Edition automatically deletes the sidenav logout button. This is due to the fact that a logout button is already present in the user dropdown menu. However, the sidenav logout button will be automatically re-enabled when following the instructions below._<br/>
 1) Navigate to Settings > Customize > Custom CSS.<br/>
 2) Paste in `@import "https://archmonger.github.io/Blackberry-Themes/Extras/bbf_organizr_logout_button.css";` at the **top** of the text box. <br/>
+
