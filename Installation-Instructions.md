@@ -1,54 +1,74 @@
-### Themes for Services _without_ Theme Support<br/>
+### Themes for Services _without_ Custom Style Sheet Support<br/>
 #### [Plex](https://www.plex.tv/), [Synclounge](https://github.com/samcm/synclounge), [Deluge](https://deluge-torrent.org/), [Jackett](https://github.com/Jackett/Jackett), [Tautulli](https://tautulli.com/), [Filebrowser](https://filebrowser.github.io/)<br/>
-For services that don't allow native CSS themes you must use [Nginx](https://nginx.org/en/download.html) to run these services behind a reverse proxy, then edit your configuration to inject CSS. This can be accomplished with subfilter (http_sub_module). Replace the `XXXXX` with the name of the web application you are using. If using the web app within Organizr, we suggest changing `bbf_XXXXX.css` to `bbf_XXXXX_in_organizr.css`.<br/>
+For services that don't allow native CSS themes you must use [Nginx](https://nginx.org/en/download.html) to run these services behind a reverse proxy, then use subfilter (http_sub_module) to inject CSS.<br/>
+
+Navigate through the [themes](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes) directory and decide on a theme that is compatible with your web application. Look at the example block below and change the information following `https://archmonger.github.io/Blackberry-Themes/Themes/` to fit your selected theme.<br/>
+##### Example: Blackberry Flat for _Ombi in Organizr_<br/>
 ```
 proxy_set_header Accept-Encoding "";
-sub_filter '</head>' '<link rel="stylesheet" type="text/css" href="https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/bbf_XXXXX.css"> </head>';
+sub_filter '</head>' '<link rel="stylesheet" type="text/css" href="https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/bbf_ombi_in_organizr.css"> </head>';
+sub_filter_once on;
+```
+##### Example: Blackberry Quicksilver for _Filebrowser_ (Standalone)<br/>
+```
+proxy_set_header Accept-Encoding "";
+sub_filter '</head>' '<link rel="stylesheet" type="text/css" href="https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Quicksilver/bbqs_filebrowser.css"> </head>';
 sub_filter_once on;
 ```
 If you wish to see a sample Nginx server block for reference, [click here](https://github.com/Archmonger/Blackberry-Themes/wiki/Sample-Nginx-Subfilter-Block).
 
 ***
 
-### Themes for Services _with_ Native Theme Support<br/>
+### Themes for Services _with_ Custom Style Sheet Support<br/>
 
 #### [Ombi](https://github.com/tidusjar/Ombi)<br/>
 1) Navigate to Settings > Configuration > Customization > Custom CSS.<br/>
-2) Paste in `@import "https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/bbf_ombi.css";`. If using Organizr, change `bbf_ombi.css` to `bbf_ombi_in_organizr.css`.<br/>
+2) Paste in a stylesheet import statement for your chosen [theme](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes) at the **top** of the text box. _For example:_
+   * `@import "https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Hearth/bbh_ombi.css";`<br/>
+   * `@import "https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Vanta/bbv_ombi_in_organizr.css";`<br/>
 
 _Note: Make sure to have Settings > Configuration > Customization > Preset Themes set to `Please Select` (disabled)._<br/>
 
 #### [Organizr V2](https://github.com/causefx/Organizr)
 1) Navigate to Settings > Customize > Custom CSS.<br/>
-2) Paste in `@import "https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/bbf_organizr.css";` at the **top** of the text box. Optionally, change `bbf_organizr.css` to `bbf_organizr_minimal_edition.css` depending on stylistic preference.<br/>
+2) Paste in a stylesheet import statement for your chosen [theme](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes) at the **top** of the text box. Optionally, change `bbf_organizr.css` to `bbf_organizr_minimal_edition.css` depending on stylistic preference._For example:_<br/>
+   * `@import "https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Royal/bbr_organizr.css";`<br/>
+   * `@import "https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Shadow/bbs_organizr_minimal_edition.css";`<br/>
 3) Navigate to Settings > Customize > Colors and Themes.<br/>
 4) Ensure Theme is set to `Organizr` and Style is set to `Dark`.<br/>
 5) Navigate to Settings > Customize > Notifications.<br/>
 6) Change type to `lzi`.<br/>
 
+_Note: Organizr Minimal Edition performs various enhancements to appeal to a minimalistic aesthetic. It is recommended to use this alongside all available Minimal Edition [Extras](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat#extras)_<br/>
+
 **_Optional:_ Suggestions for Better Visual Styling**<br/>
 * Enable `Minimal Login Screen` (Settings > Customize > Login Page).<br/>
 * Enable `Alternate Homepage Titles` (Settings > Customize > Options).<br/>
-* Consider using [BBF Organizr Custom Icons](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat#organizr-custom-icons).
+* Consider using some [extras](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat#Extras), such as Organizr custom icons!
 
 ***
 
 ### Extras<br/>
 
-#### [Organizr Minimal Edition Tooltips](https://github.com/Archmonger/Blackberry-Themes/blob/master/Extras/bbf_organizr_minimal_edition_tooltips.js)<br/>
-_Note: By default, BBF Organizr Minimal Edition automatically prevents the sidenav from expanding on hover. In order to see tab names, it is recommended you follow these steps._
+#### [Organizr Minimal Edition Tooltips](https://github.com/Archmonger/Blackberry-Themes/blob/master/Extras/organizr_minimal_edition_tooltips.js)<br/>
+Adds tooltips on hover to the Organizr sidenav. Organizr Minimal Edition themes automatically prevents the sidenav from expanding on hover. In order to see tab names, it is recommended you follow these steps.<br/>
 1) Navigate to Settings > Customize > Custom Javascript.
-2) Paste in `$.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/bbf_organizr_minimal_edition_tooltips.js');`.
+2) Paste in `$.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/organizr_minimal_edition_tooltips.js');`<br/>
 
 #### [Organizr](https://github.com/causefx/Organizr) [Custom Icons](https://github.com/Archmonger/Blackberry-Themes/tree/master/Icons)<br/>
+Custom icon packs for you to use as your tab image within Organizr.
 1) Navigate to Settings > Tab Editor > Tabs.<br/>
 2) On each individual tab, click `Edit`.<br/>
-3) For `Tab Image`, paste in `https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/Icons/bbf_XXXXX.png`. Replace the `XXXXX` with the name of the icon you are using, which can be found by looking through the [Icons](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes/Blackberry-Flat/Icons) folder. A preview image containing all icons is available within this repository's [Screenshots](https://github.com/Archmonger/Blackberry-Themes/blob/master/Screenshots) folder.<br/>
+3) For `Tab Image`, paste in a link to the theme and icon you choose. A list of icons is available within each [theme's](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes) individual `Icons` folder. _For example:_<br/>
+   * `https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Royal/Icons/bbr_tautulli.png`<br/>
+   * `https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/Icons/bbf_ombi.png`<br/>
 
-#### [Organizr Stylized Icon for Sidenav Logout Button](https://github.com/Archmonger/Blackberry-Themes/blob/master/Extras/bbf_organizr_logout_button.css)<br/>
-_Note: By default, BBF Organizr Minimal Edition automatically deletes the sidenav logout button. This is due to the fact that a logout button is already present in the user dropdown menu. However, the sidenav logout button will be automatically re-enabled when following the instructions below._<br/>
+#### [Organizr Stylized Sidenav Logout Button](https://github.com/Archmonger/Blackberry-Themes/blob/master/Extras/bbf_organizr_logout_button.css)<br/>
+This changes the sidenav logout button to follow your theme's icon pack. By default, BBF Organizr Minimal Edition automatically deletes the sidenav logout button. This is due to the fact that a logout button is already present in the user dropdown menu. However, the sidenav logout button will be automatically re-enabled when following the instructions below.<br/>
 1) Navigate to Settings > Customize > Custom CSS.<br/>
-2) Paste in `@import "https://archmonger.github.io/Blackberry-Themes/Extras/bbf_organizr_logout_button.css";` at the **top** of the text box. <br/>
+2) Paste in a style sheet import statement for your chosen [theme](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes) at the **top** of the text box. _For example:_<br/>
+   * `@import "https://archmonger.github.io/Blackberry-Themes/Extras/bbf_organizr_logout_button.css";`<br/>
+   * `@import "https://archmonger.github.io/Blackberry-Themes/Extras/bbs_organizr_logout_button.css";`<br/>
 
 ***
 
