@@ -23,7 +23,7 @@ server {
 
     # Enable nginx subfilter and apply the theme BBF Deluge WebUI in Organizr
     proxy_set_header Accept-Encoding "";
-    sub_filter '</head>' '<link rel="stylesheet" type="text/css" href="https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/bbf_deluge_webui_in_organizr.css"></head>';
+    sub_filter '</head>' '<link rel="stylesheet" type="text/css" href="https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/bbf_deluge_in_organizr.css"></head>';
     sub_filter_once on;
   }
 }
