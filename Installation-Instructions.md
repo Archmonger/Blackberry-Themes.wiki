@@ -31,7 +31,7 @@ _Note: Make sure to have Settings > Configuration > Customization > Preset Theme
 
 #### [Organizr V2](https://github.com/causefx/Organizr)
 1) Navigate to Settings > Customize > Custom CSS.<br/>
-2) Paste in a stylesheet import statement for your chosen [theme](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes) at the **top** of the text box. Optionally, change `bbf_organizr.css` to `bbf_organizr_minimal_edition.css` depending on stylistic preference._For example:_<br/>
+2) Paste in a stylesheet import statement for your chosen [theme](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes) at the **top** of the text box. _For example:_<br/>
    * `@import "https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Royal/bbr_organizr.css";`<br/>
    * `@import "https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Shadow/bbs_organizr_minimal_edition.css";`<br/>
 3) Navigate to Settings > Customize > Colors and Themes.<br/>
