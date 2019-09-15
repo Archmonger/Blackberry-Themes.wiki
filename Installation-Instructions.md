@@ -51,12 +51,12 @@ _Note: Organizr Minimal Edition performs various enhancements to appeal to a min
 ### Extras<br/>
 
 #### [Organizr Minimal Edition Tooltips](https://github.com/Archmonger/Blackberry-Themes/blob/master/Extras/organizr_minimal_edition_tooltips.js)<br/>
-Adds tooltips on hover to the Organizr sidenav. Organizr Minimal Edition themes automatically prevents the sidenav from expanding on hover. In order to see tab names, it is recommended you follow these steps.<br/>
+Adds tooltips on hover to the Organizr sidenav. Organizr Minimal Edition themes automatically prevents the sidenav from expanding on hover. In order to see tab names, it is recommended you follow these steps. This **must** be used with an Organizr Minimal Edition theme.<br/>
 1) Navigate to Settings > Customize > Custom Javascript.
 2) Paste in `$.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/organizr_minimal_edition_tooltips.js');`<br/>
 
 #### [Organizr Minimal Edition Remove Top Navbar](https://github.com/Archmonger/Blackberry-Themes/blob/master/Extras/organizr_minimal_edition_tooltips.js)<br/>
-Removes the Organizr top navbar and pushes the refresh button and profile icon into the sidenav.<br/>
+Removes the Organizr top navbar and pushes the refresh button and profile icon into the sidenav. This **must** be used with an Organizr Minimal Edition theme.<br/>
 1) Navigate to Settings > Customize > Custom Javascript.
 2) Paste in `$.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/organizr_minimal_edition_remove_topnav.js');`<br/>
 
