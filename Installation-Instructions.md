@@ -55,6 +55,11 @@ Adds tooltips on hover to the Organizr sidenav. Organizr Minimal Edition themes 
 1) Navigate to Settings > Customize > Custom Javascript.
 2) Paste in `$.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/organizr_minimal_edition_tooltips.js');`<br/>
 
+#### [Organizr Minimal Edition Remove Top Navbar](https://github.com/Archmonger/Blackberry-Themes/blob/master/Extras/organizr_minimal_edition_tooltips.js)<br/>
+Removes the Organizr top navbar and pushes the refresh button and profile icon into the sidenav.<br/>
+1) Navigate to Settings > Customize > Custom Javascript.
+2) Paste in `$.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/organizr_minimal_edition_remove_topnav.js');`<br/>
+
 #### [Organizr](https://github.com/causefx/Organizr) [Custom Icons](https://github.com/Archmonger/Blackberry-Themes/tree/master/Icons)<br/>
 Custom icon packs for you to use as your tab image within Organizr.
 1) Navigate to Settings > Tab Editor > Tabs.<br/>
