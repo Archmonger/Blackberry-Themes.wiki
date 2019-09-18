@@ -45,7 +45,7 @@ _Note: Organizr Minimal Edition performs various enhancements to appeal to a min
 * Enable `Minimal Login Screen` (Settings > Customize > Login Page).<br/>
 * Enable `Alternate Homepage Titles` (Settings > Customize > Options).<br/>
 * Consider using some [extras](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat#Extras), such as Organizr custom icons!
-* Consider following the [Organizr Suggested Configuration](https://github.com/Archmonger/Blackberry-Themes/wiki/Suggested-Organizr-Configuration)
+* Consider following the [Organizr Suggested Configuration](https://github.com/Archmonger/Blackberry-Themes/wiki/Suggested-Organizr-Configuration).
 
 ***
 
