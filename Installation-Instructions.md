@@ -1,5 +1,5 @@
-### Themes for Services _without_ Custom Style Sheet Support<br/>
-#### [Plex](https://www.plex.tv/), [Synclounge](https://github.com/samcm/synclounge), [Deluge](https://deluge-torrent.org/), [Jackett](https://github.com/Jackett/Jackett), [Tautulli](https://tautulli.com/), [Filebrowser](https://filebrowser.github.io/)<br/>
+## Themes for Services _without_ Custom Style Sheet Support<br/>
+### [Plex](https://www.plex.tv/), [Synclounge](https://github.com/samcm/synclounge), [Deluge](https://deluge-torrent.org/), [Jackett](https://github.com/Jackett/Jackett), [Tautulli](https://tautulli.com/), [Filebrowser](https://filebrowser.github.io/)<br/>
 For services that don't allow native CSS themes you must use [Nginx](https://nginx.org/en/download.html) to run these services behind a reverse proxy, then use subfilter (http_sub_module) to inject CSS.<br/>
 
 Navigate through the [themes](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes) directory and decide on a theme that is compatible with your web application. Look at the example block below and change the information following `https://archmonger.github.io/Blackberry-Themes/Themes/` to fit your selected theme.<br/>
@@ -17,11 +17,9 @@ sub_filter_once on;
 ```
 If you wish to see a sample Nginx server block for reference, [click here](https://github.com/Archmonger/Blackberry-Themes/wiki/Sample-Nginx-Subfilter-Block).
 
-***
+## Themes for Services _with_ Custom Style Sheet Support<br/>
 
-### Themes for Services _with_ Custom Style Sheet Support<br/>
-
-#### [Ombi](https://github.com/tidusjar/Ombi)<br/>
+### [Ombi](https://github.com/tidusjar/Ombi)<br/>
 1) Navigate to Settings > Configuration > Customization > Custom CSS.<br/>
 2) Paste in a stylesheet import statement for your chosen [theme](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes) at the **top** of the text box. _For example:_
    * `@import "https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Hearth/bbh_ombi.css";`<br/>
@@ -29,7 +27,7 @@ If you wish to see a sample Nginx server block for reference, [click here](https
 
 _Note: Make sure to have Settings > Configuration > Customization > Preset Themes set to `Please Select` (disabled)._<br/>
 
-#### [Organizr V2](https://github.com/causefx/Organizr)
+### [Organizr V2](https://github.com/causefx/Organizr)
 1) Navigate to Settings > Customize > Custom CSS.<br/>
 2) Paste in a stylesheet import statement for your chosen [theme](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes) at the **top** of the text box. _For example:_<br/>
    * `@import "https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Royal/bbr_organizr.css";`<br/>
@@ -47,21 +45,19 @@ _Note: Organizr Minimal Edition performs various enhancements to appeal to a min
 * Consider using some [extras](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat#Extras), such as Organizr custom icons!
 * Consider following the [Organizr Suggested Configuration](https://github.com/Archmonger/Blackberry-Themes/wiki/Suggested-Organizr-Configuration).
 
-***
+## Extras<br/>
 
-### Extras<br/>
-
-#### [Organizr Minimal Edition Tooltips](https://github.com/Archmonger/Blackberry-Themes/blob/master/Extras/organizr_minimal_edition_tooltips.js)<br/>
+### [Organizr Minimal Edition Tooltips](https://github.com/Archmonger/Blackberry-Themes/blob/master/Extras/organizr_minimal_edition_tooltips.js)<br/>
 Adds tooltips on hover to the Organizr sidenav. Organizr Minimal Edition themes automatically prevents the sidenav from expanding on hover. In order to see tab names, it is recommended you follow these steps. This **must** be used with an Organizr Minimal Edition theme.<br/>
 1) Navigate to Settings > Customize > Custom Javascript.
 2) Paste in `$.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/organizr_minimal_edition_tooltips.js');`<br/>
 
-#### [Organizr Minimal Edition Remove Top Navbar](https://github.com/Archmonger/Blackberry-Themes/blob/master/Extras/organizr_minimal_edition_tooltips.js)<br/>
+### [Organizr Minimal Edition Remove Top Navbar](https://github.com/Archmonger/Blackberry-Themes/blob/master/Extras/organizr_minimal_edition_tooltips.js)<br/>
 Removes the Organizr top navbar and pushes the refresh button and profile icon into the sidenav. This **must** be used with an Organizr Minimal Edition theme.<br/>
 1) Navigate to Settings > Customize > Custom Javascript.
 2) Paste in `$.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/organizr_minimal_edition_remove_topnav.js');`<br/>
 
-#### [Organizr](https://github.com/causefx/Organizr) [Custom Icons](https://github.com/Archmonger/Blackberry-Themes/tree/master/Icons)<br/>
+### [Organizr](https://github.com/causefx/Organizr) [Custom Icons](https://github.com/Archmonger/Blackberry-Themes/tree/master/Icons)<br/>
 Custom icon packs for you to use as your tab image within Organizr.
 1) Navigate to Settings > Tab Editor > Tabs.<br/>
 2) On each individual tab, click `Edit`.<br/>
@@ -69,7 +65,7 @@ Custom icon packs for you to use as your tab image within Organizr.
    * `https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Royal/Icons/bbr_tautulli.png`<br/>
    * `https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/Icons/bbf_ombi.png`<br/>
 
-#### [Organizr Stylized Sidenav Logout Button](https://github.com/Archmonger/Blackberry-Themes/blob/master/Extras/bbf_organizr_logout_button.css)<br/>
+### [Organizr Stylized Sidenav Logout Button](https://github.com/Archmonger/Blackberry-Themes/blob/master/Extras/bbf_organizr_logout_button.css)<br/>
 This changes the sidenav logout button to follow your theme's icon pack. By default, BBF Organizr Minimal Edition automatically deletes the sidenav logout button. This is due to the fact that a logout button is already present in the user dropdown menu. However, the sidenav logout button will be automatically re-enabled when following the instructions below.<br/>
 1) Navigate to Settings > Customize > Custom CSS.<br/>
 2) Paste in a style sheet import statement for your chosen [theme](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes) at the **top** of the text box. _For example:_<br/>
