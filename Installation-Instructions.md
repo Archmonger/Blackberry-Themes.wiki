@@ -45,6 +45,7 @@ _Note: Organizr Minimal Edition performs various enhancements to appeal to a min
 * Enable `Minimal Login Screen` (Settings > Customize > Login Page).<br/>
 * Enable `Alternate Homepage Titles` (Settings > Customize > Options).<br/>
 * Consider using some [extras](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat#Extras), such as Organizr custom icons!
+* Consider following the [Organizr Suggested Configuration](https://github.com/Archmonger/Blackberry-Themes/wiki/Suggested-Organizr-Configuration)
 
 ***
 
@@ -74,19 +75,3 @@ This changes the sidenav logout button to follow your theme's icon pack. By defa
 2) Paste in a style sheet import statement for your chosen [theme](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes) at the **top** of the text box. _For example:_<br/>
    * `@import "https://archmonger.github.io/Blackberry-Themes/Extras/bbf_organizr_logout_button.css";`<br/>
    * `@import "https://archmonger.github.io/Blackberry-Themes/Extras/bbs_organizr_logout_button.css";`<br/>
-
-***
-
-### Suggested Organizr Configuration<br/>
-* **Organizr V2:** Depending on stylistic preference, use [BBF Organizr Minimal Edition](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat#organizr-v2). Ensure that Plex Back-end authentication is turned on, and do not use Plex oAuth due to stylistic purposes and ease of use (Settings > System Settings > Main > Authentication > Authentication Backend). Disable Organizr local user registration (Settings > System Settings > Main > Login > Hide Registration) and have all users login through their Plex credentials. Have PHP Mailer's Forgot Password function to provide a link to Plex's [password reset page](https://app.plex.tv/auth#?resetPassword) (Settings > Plugins > PHP Mailer > Templates > Reset Password). Have no tabs to be set up as "Splash" (Settings > Tab Editor > Tabs) since the splash screen is unneeded. Use Minimal Edition Tooltips.<br/>
-* **Plex:** Use [BBF Plex in Organizr](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat#non-integrated-themes). We suggest making this the first Organizr tab, and naming it "Watch". We also suggest setting it to be the default tab. Have this tab be user viewable.<br/>
-* **Ombi:** Use [BBF Ombi in Organizr](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat#ombi). We suggest making this the second Organizr tab and naming it "Request". Have this tab be user viewable and configured with Organizr SSO.<br/>
-* **Synclounge:** Use [BBF Synclounge in Organizr](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat#non-integrated-themes). We suggest making this the third Organizr tab and naming it "Requests". Have this tab be user viewable.<br/>
-* **Tautulli:** Use [BBF Tautulli in Organizr](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat#non-integrated-themes). We suggest making this the fourth Organizr tab and naming it "Statistics". Have this tab be user viewable, set up Guest Access within Tautulli and configured with Organizr SSO.<br/>
-* **Organzr Homepage:** Utilize the Organizr homepage as a dedicated calendar tab with Plex Now Playing underneath the calendar (Settings > Tab Editor > Homepage Items). We suggest making this the fifth Organizr tab. Have this tab be user viewable. If you consider adding more elements to the homepage, consider making them only viewable by Co-Admins or Admins. This is to avoid having "Recently Added" on both the Plex tab and Organizr Homepage tab, and requested information on both the Ombi tab and Organizr Homepage tab. It's generally good design to avoid presenting redundant information to users. 
-* **Donate:** Use [BBF Organizr Custom Icons](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat#organizr-custom-icons) to choose a donation button (Bitcoin/Paypal/Donate/Donate_Alternate). Set Organizr to open your donation link in a new window. We suggest making this the sixth Organizr tab. Have this tab be user viewable.
-* **Jackett:** Use [BBF Jackett in Organizr](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat#non-integrated-themes). Have this tab be viewable by ADMINS ONLY.<br/>
-* **Deluge:** Use [BBF Deluge in Organizr](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat#non-integrated-themes). Have this tab be viewable by ADMINS ONLY.<br/>
-* **Filebrowser:** Use [BBF Filebrowser in Organizr](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat#filebrowser). Have this tab be viewable by ADMINS ONLY.<br/>
-*  **Sonarr:** Coming soon.<br/>
-*  **Radarr:** Coming soon.<br/>
