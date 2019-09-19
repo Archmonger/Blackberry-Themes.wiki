@@ -1,3 +1,16 @@
+## In Organizr Theme Installation
+You can install themes by simply adding custom JavaScript. These themes will only be applied while you are within Organizr, but will work with any Organizr tab.
+1) Navigate to Settings > Customize > Appearance > Custom JavaScript
+2) Paste in a JavaScript import statement for your chosen [theme](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes). _For example:_
+```
+$.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/theme_installer.js', function(){
+    // First variable is your Organizr tab name. Second variable is a link to the theme you want to apply.
+    themeInstaller("Filebrowser","https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Shadow/bbs_filebrowser_in_organizr.css");
+    themeInstaller("Deluge","https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/bbf_deluge_in_organizr.css");
+});
+```
+_Note: Blackberry Theme Installer will only work if your iframes are on the same domain as Organizr._
+
 ## Themes for Services _without_ Custom Style Sheet Support<br/>
 ### [Plex](https://www.plex.tv/), [Synclounge](https://github.com/samcm/synclounge), [Deluge](https://deluge-torrent.org/), [Jackett](https://github.com/Jackett/Jackett), [Tautulli](https://tautulli.com/), [Filebrowser](https://filebrowser.github.io/)<br/>
 For services that don't allow native CSS themes you must use [Nginx](https://nginx.org/en/download.html) to run these services behind a reverse proxy, then use subfilter (http_sub_module) to inject CSS.<br/>
