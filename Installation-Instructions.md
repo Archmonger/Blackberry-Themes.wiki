@@ -1,28 +1,33 @@
 ## In Organizr Theme Installation
-You can install themes by simply adding custom JavaScript. These themes will only be applied while you are within Organizr, but will work with any Organizr tab.
+You can install _In Organizr_ variants by through custom JavaScript. This allows for our _In Organizr_ customization to only be applied while you are within Organizr. This will work with any Organizr tab that is on the same domain as Organizr.
 1) Navigate to Settings > Customize > Appearance > Custom JavaScript
-2) Paste in a JavaScript import statement for your chosen [theme](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes). _For example:_
+2) Paste in a JavaScript getScript statement for your chosen [theme](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes).
+##### Example: Blackberry Shadow for Filebrowser in Organizr _and_ Blackberry Flat for Deluge in Organizr<br/>
 ```
 $.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/theme_installer.js', function(){
     // First variable is your Organizr tab name. Second variable is a link to the theme you want to apply.
     themeInstaller("Filebrowser","https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Shadow/bbs_filebrowser_in_organizr.css");
+
+    // You can also use this for multiple themes at once by simply calling themeInstaller again!
     themeInstaller("Deluge","https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/bbf_deluge_in_organizr.css");
 });
 ```
-_Note: Blackberry Theme Installer will only work if your iframes are on the same domain as Organizr._
+3) _Optional:_ **If are using this method to install In Organizr versions of our themes**, we recommend using the [installation instructions]() below to also install the standalone versions. This is in order to make things look pretty even if you open your tabs outside of Organizr!
 
-## Themes for Services _without_ Custom Style Sheet Support<br/>
+_Note: Blackberry Theme Installer will work with links to any theme, even if they are not hosted by Blackberry Themes._
+
+## Standalone Themes for Services _without_ Custom Style Sheet Support<br/>
 ### [Plex](https://www.plex.tv/), [Synclounge](https://github.com/samcm/synclounge), [Deluge](https://deluge-torrent.org/), [Jackett](https://github.com/Jackett/Jackett), [Tautulli](https://tautulli.com/), [Filebrowser](https://filebrowser.github.io/)<br/>
 For services that don't allow native CSS themes you must use [Nginx](https://nginx.org/en/download.html) to run these services behind a reverse proxy, then use subfilter (http_sub_module) to inject CSS.<br/>
 
 Navigate through the [themes](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes) directory and decide on a theme that is compatible with your web application. Look at the example block below and change the information following `https://archmonger.github.io/Blackberry-Themes/Themes/` to fit your selected theme.<br/>
-##### Example: Blackberry Flat for _Ombi in Organizr_<br/>
+##### Example: Blackberry Flat for Ombi<br/>
 ```
 proxy_set_header Accept-Encoding "";
-sub_filter '</head>' '<link rel="stylesheet" type="text/css" href="https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/bbf_ombi_in_organizr.css"> </head>';
+sub_filter '</head>' '<link rel="stylesheet" type="text/css" href="https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/bbf_ombi.css"> </head>';
 sub_filter_once on;
 ```
-##### Example: Blackberry Quicksilver for _Filebrowser_ (Standalone)<br/>
+##### Example: Blackberry Quicksilver for Filebrowser<br/>
 ```
 proxy_set_header Accept-Encoding "";
 sub_filter '</head>' '<link rel="stylesheet" type="text/css" href="https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Quicksilver/bbqs_filebrowser.css"> </head>';
@@ -30,13 +35,13 @@ sub_filter_once on;
 ```
 If you wish to see a sample Nginx server block for reference, [click here](https://github.com/Archmonger/Blackberry-Themes/wiki/Sample-Nginx-Subfilter-Block).
 
-## Themes for Services _with_ Custom Style Sheet Support<br/>
+## Standalone Themes for Services _with_ Custom Style Sheet Support<br/>
 
 ### [Ombi](https://github.com/tidusjar/Ombi)<br/>
 1) Navigate to Settings > Configuration > Customization > Custom CSS.<br/>
 2) Paste in a stylesheet import statement for your chosen [theme](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes) at the **top** of the text box. _For example:_
    * `@import "https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Hearth/bbh_ombi.css";`<br/>
-   * `@import "https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Vanta/bbv_ombi_in_organizr.css";`<br/>
+   * `@import "https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Vanta/bbv_ombi.css";`<br/>
 
 _Note: Make sure to have Settings > Configuration > Customization > Preset Themes set to `Please Select` (disabled)._<br/>
 
