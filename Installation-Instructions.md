@@ -12,7 +12,7 @@ $.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/theme_install
     themeInstaller("Deluge","https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/bbf_deluge_in_organizr.css");
 });
 ```
-3) _Optional:_ **If are using this method to install In Organizr versions of our themes**, we recommend using the [installation instructions]() below to also install the standalone versions. This is in order to make things look pretty even if you open your tabs outside of Organizr!
+3) _Optional:_ **If are using this method to install In Organizr versions of our themes**, we recommend using the [installation instructions](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#standalone-themes-for-services-without-custom-style-sheet-support) below to also install the standalone versions. This is in order to make things look pretty even if you open your tabs outside of Organizr!
 
 _Note: Blackberry Theme Installer will work with links to any theme, even if they are not hosted by Blackberry Themes._
 
