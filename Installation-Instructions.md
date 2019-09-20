@@ -3,7 +3,7 @@ You can install themes, such as our _In Organizr_ variants, on Organizr tabs thr
 1) Navigate to Settings > Customize > Appearance > Custom JavaScript
 2) Paste in a JavaScript getScript statement for your chosen [theme](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes).
 ##### Example: Blackberry Shadow for Filebrowser in Organizr _and_ Blackberry Flat for Deluge in Organizr<br/>
-```
+```js
 $.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/theme_installer.js', function(){
     // First variable is your Organizr tab name. Second variable is a link to the theme you want to apply.
     themeInstaller("Filebrowser","https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Shadow/bbs_filebrowser_in_organizr.css");
@@ -22,13 +22,13 @@ For services that don't allow native CSS themes you must use [Nginx](https://ngi
 
 Navigate through the [themes](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes) directory and decide on a theme that is compatible with your web application. Look at the example block below and change the information following `https://archmonger.github.io/Blackberry-Themes/Themes/` to fit your selected theme.<br/>
 ##### Example: Blackberry Flat for Ombi<br/>
-```
+```html
 proxy_set_header Accept-Encoding "";
 sub_filter '</head>' '<link rel="stylesheet" type="text/css" href="https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/bbf_ombi.css"> </head>';
 sub_filter_once on;
 ```
 ##### Example: Blackberry Quicksilver for Filebrowser<br/>
-```
+```html
 proxy_set_header Accept-Encoding "";
 sub_filter '</head>' '<link rel="stylesheet" type="text/css" href="https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Quicksilver/bbqs_filebrowser.css"> </head>';
 sub_filter_once on;
