@@ -4,8 +4,9 @@ We are a theming group dedicated to creating a consistent UI experience across m
 
 ### Wiki Outline
 * [FAQ](https://github.com/Archmonger/Blackberry-Themes/wiki/FAQ)
-* [Installation Instructions: Blackberry Flat](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat)
+* [Installation Instructions](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions)
 * [Sample Nginx Subfilter Block](https://github.com/Archmonger/Blackberry-Themes/wiki/Sample-Nginx-Subfilter-Block)
+* [Suggested Organizr Configuration](https://github.com/Archmonger/Blackberry-Themes/wiki/Suggested-Organizr-Configuration)
 * [Credits](https://github.com/Archmonger/Blackberry-Themes/wiki/Credits)
 
 ### Like what we do? Donate!
