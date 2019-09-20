@@ -12,7 +12,7 @@ $.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/theme_install
     themeInstaller("Deluge","https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/bbf_deluge_in_organizr.css");
 });
 ```
-3) _Optional:_ **If are using this method to install In Organizr versions of our themes**, we recommend using the applicable [installation instructions](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#standalone-themes-for-services-without-custom-style-sheet-support) below to also install the standalone versions. This is in order to make things look pretty even if you open your tabs outside of Organizr!
+3) _Optional:_ **If are using this method to install In Organizr versions of our themes**, we recommend using the applicable [installation instructions](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#standalone-themes-for-services-without-custom-style-sheet-support) below to also install the standalone versions. This will allow your web services to be themed even if you open your tabs outside of Organizr (such as ctrl clicking a tab)!
 
 _Note: Blackberry Theme Installer will work with links to any theme, even if they are not hosted by Blackberry Themes._
 
@@ -91,5 +91,5 @@ This changes the sidenav logout button to follow your theme's icon pack. By defa
    * `@import "https://archmonger.github.io/Blackberry-Themes/Extras/bbs_organizr_logout_button.css";`<br/>
 
 ### [Blackberry Theme Installer](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#in-organizr-theme-installation)<br/>
-Install themes on to Organizr tabs with ease! Easy to use and works with any theme, even if they are not hosted by Blackberry Themes. View our instructions [here](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#themes-for-organizr-tabs).
-_Note:_ Does not work with subdomains, only with subdirectories. 
+Install themes on to Organizr tabs with ease! Easy to use and works with any theme, even if they are not hosted by Blackberry Themes. View our instructions [here](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#themes-for-organizr-tabs).<br/>
+_Note: Does not work with subdomains, only with subdirectories._
