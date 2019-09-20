@@ -1,5 +1,5 @@
 ## Themes for Organizr Tabs
-You can install themes, such as our _In Organizr_ variants, on Organizr tabs through custom JavaScript. Utilizing this method allows for our _In Organizr_ customization to only be applied while you are within Organizr. **This will only work with tabs that are hosted on the same domain as Organizr. Subdomains do not work.** If using subdomains, you must either switch to sub-directories, or install these themes using [alternate methods](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#standalone-themes-for-services-without-custom-style-sheet-support).
+You can install themes, such as our _In Organizr_ variants, on Organizr tabs through custom JavaScript. Utilizing this method allows for our _In Organizr_ customization to only be applied while you are within Organizr. **This will only work with tabs that are hosted on the same domain as Organizr. Subdomains do not work.** If using subdomains, you must either switch to subdirectories, or install these themes using [alternate methods](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#standalone-themes-for-services-without-custom-style-sheet-support).
 1) Navigate to Settings > Customize > Appearance > Custom JavaScript
 2) Paste in a JavaScript getScript statement for your chosen [theme](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes).
 ##### Example: Blackberry Shadow for Filebrowser in Organizr _and_ Blackberry Flat for Deluge in Organizr<br/>
@@ -92,3 +92,4 @@ This changes the sidenav logout button to follow your theme's icon pack. By defa
 
 ### [Blackberry Theme Installer](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#in-organizr-theme-installation)<br/>
 Install themes on to Organizr tabs with ease! Easy to use and works with any theme, even if they are not hosted by Blackberry Themes. View our instructions [here](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#themes-for-organizr-tabs).
+_Note:_ Does not work with subdomains, only with subdirectories. 
