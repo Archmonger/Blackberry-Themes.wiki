@@ -1,5 +1,5 @@
-## Themes for Organizr Tabs
-You can install themes, such as our _In Organizr_ variants, on Organizr tabs through custom JavaScript. Utilizing this method allows for our _In Organizr_ customization to only be applied while you are within Organizr. **This will only work with tabs that are hosted on the same domain as Organizr. Subdomains do not work.** If using subdomains, you must either switch to subdirectories, or install these themes using [alternate methods](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#standalone-themes-for-services-without-custom-style-sheet-support).
+## Blackberry Theme Installer - For Organizr Tabs
+You can install themes, such as our _In Organizr_ variants, on Organizr tabs through custom JavaScript. Utilizing this method allows for our _In Organizr_ customization to only be applied while you are within Organizr. **This will only work with tabs that are hosted on the same domain as Organizr. Subdomains do not work.** If using subdomains you must either switch to subdirectories, or install these themes using [alternate methods](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#standalone-themes-for-services-without-custom-style-sheet-support).
 1) Navigate to Settings > Customize > Appearance > Custom JavaScript
 2) Paste in a JavaScript getScript statement for your chosen [theme](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes).
 ##### Example: Blackberry Shadow for Filebrowser in Organizr _and_ Blackberry Flat for Deluge in Organizr<br/>
@@ -8,7 +8,7 @@ $.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/theme_install
     // First variable is your Organizr tab name. Second variable is a link to the theme you want to apply.
     themeInstaller("Filebrowser","https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Shadow/bbs_filebrowser_in_organizr.css");
 
-    // You can also use this for multiple themes at once by simply calling themeInstaller again!
+    // You can also use this for unlimited themes at once by simply calling themeInstaller again!
     themeInstaller("Deluge","https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/bbf_deluge_in_organizr.css");
 });
 ```
@@ -16,7 +16,7 @@ $.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/theme_install
 
 _Note: Blackberry Theme Installer will work with links to any theme, even if they are not hosted by Blackberry Themes._
 
-## Standalone Themes for Services _without_ Custom Style Sheet Support<br/>
+## Nginx Installation Method - For Services _without_ Custom Style Sheet Support<br/>
 ### [Plex](https://www.plex.tv/), [Synclounge](https://github.com/samcm/synclounge), [Deluge](https://deluge-torrent.org/), [Jackett](https://github.com/Jackett/Jackett), [Tautulli](https://tautulli.com/), [Filebrowser](https://filebrowser.github.io/)<br/>
 For services that don't allow native CSS themes you must use [Nginx](https://nginx.org/en/download.html) to run these services behind a reverse proxy, then use subfilter (http_sub_module) to inject CSS.<br/>
 
@@ -35,7 +35,7 @@ sub_filter_once on;
 ```
 If you wish to see a sample Nginx server block for reference, [click here](https://github.com/Archmonger/Blackberry-Themes/wiki/Sample-Nginx-Subfilter-Block).
 
-## Standalone Themes for Services _with_ Custom Style Sheet Support<br/>
+## Native Installation Method - For Services _with_ Custom Style Sheet Support<br/>
 
 ### [Ombi](https://github.com/tidusjar/Ombi)<br/>
 1) Navigate to Settings > Configuration > Customization > Custom CSS.<br/>
