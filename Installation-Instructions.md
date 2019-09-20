@@ -1,5 +1,5 @@
 ## Blackberry Theme Installer - For Organizr Tabs
-You can install themes, such as our _In Organizr_ variants, on Organizr tabs through custom JavaScript. Utilizing this method allows for our _In Organizr_ customization to only be applied while you are within Organizr. **This will only work with tabs that are hosted on the same domain as Organizr. Subdomains do not work.** If using subdomains you must either switch to subdirectories, or install these themes using [alternate methods](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#standalone-themes-for-services-without-custom-style-sheet-support).
+You can install themes, such as our _In Organizr_ variants, on Organizr tabs through custom JavaScript. Utilizing this method allows for our _In Organizr_ customization to only be applied while you are within Organizr. **This will only work with tabs that are hosted on the same domain as Organizr. Subdomains do not work.** If using subdomains you must either switch to subdirectories, or install these themes using [alternate methods](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#nginx-installation-method---for-services-without-custom-style-sheet-support).
 1) Navigate to Settings > Customize > Appearance > Custom JavaScript
 2) Paste in a JavaScript getScript statement for your chosen [theme](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes).
 ##### Example: Blackberry Shadow for Filebrowser in Organizr _and_ Blackberry Flat for Deluge in Organizr<br/>
@@ -12,7 +12,7 @@ $.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/theme_install
     themeInstaller("Deluge","https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/bbf_deluge_in_organizr.css");
 });
 ```
-3) _Optional:_ **If are using this method to install In Organizr versions of our themes**, we recommend using the applicable [installation instructions](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#standalone-themes-for-services-without-custom-style-sheet-support) below to also install the standalone versions. This will allow your web services to be themed even if you open your tabs outside of Organizr (such as ctrl clicking a tab)!
+3) _Optional:_ **If are using this method to install In Organizr versions of our themes**, we recommend using the applicable [installation instructions](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#nginx-installation-method---for-services-without-custom-style-sheet-support) below to also install the standalone versions. This will allow your web services to be themed even if you open your tabs outside of Organizr (such as ctrl clicking a tab)!
 
 _Note: Blackberry Theme Installer will work with links to any theme, even if they are not hosted by Blackberry Themes._
 
@@ -90,6 +90,6 @@ This changes the sidenav logout button to follow your theme's icon pack. By defa
    * `@import "https://archmonger.github.io/Blackberry-Themes/Extras/bbf_organizr_logout_button.css";`<br/>
    * `@import "https://archmonger.github.io/Blackberry-Themes/Extras/bbs_organizr_logout_button.css";`<br/>
 
-### [Blackberry Theme Installer](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#in-organizr-theme-installation)<br/>
-Install themes on to Organizr tabs with ease! Easy to use and works with any theme, even if they are not hosted by Blackberry Themes. View our instructions [here](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#themes-for-organizr-tabs).<br/>
+### [Blackberry Theme Installer](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#blackberry-theme-installer---for-organizr-tabs)<br/>
+Install themes on to Organizr tabs with ease! Easy to use and works with any theme, even if they are not hosted by Blackberry Themes. View our instructions [here](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#blackberry-theme-installer---for-organizr-tabs).<br/>
 _Note: Does not work with subdomains, only with subdirectories._
