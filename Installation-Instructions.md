@@ -6,10 +6,10 @@ You can install themes, such as our _In Organizr_ variants, on Organizr tabs thr
 ```js
 $.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/theme_installer.js', function(){
     // First variable is your Organizr tab name. Second variable is a link to the theme you want to apply.
-    themeInstaller("Filebrowser","https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Shadow/bbs_filebrowser_in_organizr.css");
+    themeInstaller("Filebrowser","bbs filebrowser in organizr");
 
     // You can also use this for unlimited themes at once by simply calling themeInstaller again!
-    themeInstaller("Deluge","https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/bbf_deluge_in_organizr.css");
+    themeInstaller("Deluge","bbf deluge in organizr");
 });
 ```
 3) _Optional:_ **If are using this method to install In Organizr versions of our themes**, we recommend using the applicable [installation instructions](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#nginx-installation-method---for-services-without-custom-style-sheet-support) below to also install the standalone versions. This will allow your web services to be themed even if you open your tabs outside of Organizr (such as ctrl clicking a tab)!
