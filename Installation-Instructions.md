@@ -10,6 +10,9 @@ $.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/theme_install
 
     // You can also use this for unlimited themes at once by simply calling themeInstaller again!
     themeInstaller("Deluge","bbf deluge in organizr");
+
+    // Also has the ability to install any theme from a URL!
+    themeInstaller("Sonarr","https://gilbn.github.io/theme.park/CSS/themes/sonarr/plex.css");
 });
 ```
 3) _Optional:_ **If are using this method to install In Organizr versions of our themes**, we recommend using the applicable [installation instructions](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#nginx-installation-method---for-services-without-custom-style-sheet-support) below to also install the standalone versions. This will allow your web services to be themed even if you open your tabs outside of Organizr (such as ctrl clicking a tab)!
