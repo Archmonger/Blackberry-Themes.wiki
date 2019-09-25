@@ -1,3 +1,10 @@
+## Outline
+- Theme Installation
+  - [Blackberry Theme installer - For Organizr Tabs](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#blackberry-theme-installer-method---for-organizr-tabs)
+  - [Nginx Installation Method - For Services _without_ Custom Style Sheet Support](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#nginx-installation-method---for-services-without-custom-style-sheet-support)
+  - [Native Installation Method - For Services _with_ Custom Style Sheet Support](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#native-installation-method---for-services-with-custom-style-sheet-support)
+- [Extras](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#extras)
+
 ## Blackberry Theme Installer Method - For Organizr Tabs
 You can install themes, such as our _In Organizr_ variants, on Organizr tabs through custom JavaScript. Utilizing this method allows for our _In Organizr_ customization to only be applied while you are within Organizr. **This will only work with tabs that are hosted on the same domain as Organizr. Subdomains do not work.** If using subdomains you must either switch to subdirectories, or install these themes using [alternate methods](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#nginx-installation-method---for-services-without-custom-style-sheet-support).
 1) Navigate to Settings > Customize > Appearance > Custom JavaScript
