@@ -1,9 +1,30 @@
 ## Outline
 - Theme Installation
+  - [Nginx Installation Method - For Organizr Tabs]()
   - [Blackberry Theme installer - For Organizr Tabs](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#blackberry-theme-installer-method---for-organizr-tabs)
-  - [Nginx Installation Method - For Services _without_ Custom Style Sheet Support](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#nginx-installation-method---for-services-without-custom-style-sheet-support)
-  - [Native Installation Method - For Services _with_ Custom Style Sheet Support](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#native-installation-method---for-services-with-custom-style-sheet-support)
+  - [Nginx Installation Method - For Standalone Services _without_ Custom Style Sheet Support](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#nginx-installation-method---for-standalone-services-without-custom-style-sheet-support)
+  - [Native Installation Method - For Standalone Services _with_ Custom Style Sheet Support](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#native-installation-method---for-standalone-services-with-custom-style-sheet-support)
 - [Extras](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#extras)
+
+## Nginx Installation Method - For Organizr Tabs<br/>
+When installing In Organizr theme variants you must use [Nginx](https://nginx.org/en/download.html) to run these services behind a reverse proxy, then use subfilter (http_sub_module) to inject CSS and Javascript.<br/>
+
+Navigate through the [themes](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes) directory and decide on a theme that is compatible with your web application. Look at the example block below and change the information following `https://archmonger.github.io/Blackberry-Themes/Themes/` to fit your selected theme.<br/>
+##### Example: Blackberry Flat for Ombi in Organizr<br/>
+```html
+proxy_set_header Accept-Encoding "";
+sub_filter '</head>' '<link rel="stylesheet" type="text/css" href="https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/bbf_ombi_in_organizr.css"> </head>';
+sub_filter '</body>' '<script language="javascript" src="https://archmonger.github.io/Blackberry-Themes/Extras/in_organizr_background_fix.js"></script></body>';
+sub_filter_once on;
+```
+##### Example: Blackberry Quicksilver for Filebrowser in Organizr<br/>
+```html
+proxy_set_header Accept-Encoding "";
+sub_filter '</head>' '<link rel="stylesheet" type="text/css" href="https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Quicksilver/bbqs_filebrowser_in_organizr.css"> </head>';
+sub_filter '</body>' '<script language="javascript" src="https://archmonger.github.io/Blackberry-Themes/Extras/in_organizr_background_fix.js"></script></body>';
+sub_filter_once on;
+```
+If you wish to see a sample Nginx server block for reference, [click here](https://github.com/Archmonger/Blackberry-Themes/wiki/Sample-Nginx-Subfilter-Block).
 
 ## Blackberry Theme Installer Method - For Organizr Tabs
 You can install themes, such as our _In Organizr_ variants, on Organizr tabs through custom JavaScript. Utilizing this method allows for our _In Organizr_ customization to only be applied while you are within Organizr. **This will only work with tabs that are hosted on the same domain as Organizr. Subdomains do not work.** If using subdomains you must either switch to subdirectories, or install these themes using [alternate methods](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#nginx-installation-method---for-services-without-custom-style-sheet-support).
@@ -22,9 +43,8 @@ $.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/theme_install
     themeInstaller("Sonarr","https://gilbn.github.io/theme.park/CSS/themes/sonarr/plex.css");
 });
 ```
-3) _Optional:_ **If are using this method to install In Organizr versions of our themes**, we recommend using the applicable [installation instructions](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#nginx-installation-method---for-services-without-custom-style-sheet-support) below to also install the standalone versions. This will allow your web services to be themed even if you open your tabs outside of Organizr (such as ctrl clicking a tab)!
 
-## Nginx Installation Method - For Services _without_ Custom Style Sheet Support<br/>
+## Nginx Installation Method - For Standalone Services _without_ Custom Style Sheet Support<br/>
 ### [Plex](https://www.plex.tv/), [Synclounge](https://github.com/samcm/synclounge), [Deluge](https://deluge-torrent.org/), [Jackett](https://github.com/Jackett/Jackett), [Tautulli](https://tautulli.com/), [Filebrowser](https://filebrowser.github.io/)<br/>
 For services that don't allow native CSS themes you must use [Nginx](https://nginx.org/en/download.html) to run these services behind a reverse proxy, then use subfilter (http_sub_module) to inject CSS.<br/>
 
@@ -43,7 +63,7 @@ sub_filter_once on;
 ```
 If you wish to see a sample Nginx server block for reference, [click here](https://github.com/Archmonger/Blackberry-Themes/wiki/Sample-Nginx-Subfilter-Block).
 
-## Native Installation Method - For Services _with_ Custom Style Sheet Support<br/>
+## Native Installation Method - For Standalone Services _with_ Custom Style Sheet Support<br/>
 
 ### [Ombi](https://github.com/tidusjar/Ombi)<br/>
 1) Navigate to Settings > Configuration > Customization > Custom CSS.<br/>
