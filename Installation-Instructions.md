@@ -48,7 +48,7 @@ _Note: Make sure to have Settings > Configuration > Customization > Preset Theme
 <br/>
 
 ## Blackberry Theme Installer Method - For Organizr Tabs
-You can install themes, such as our _In Organizr_ variants, on Organizr tabs through custom JavaScript. Utilizing this method allows for our _In Organizr_ customization to only be applied while you are within Organizr. **This will only work with tabs that are hosted on the same domain as Organizr. Subdomains do not work.** If using subdomains you must either switch to subdirectories, or install these themes using [alternate methods](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#nginx-installation-method---for-services-without-custom-style-sheet-support).
+You can install themes, such as our _In Organizr_ variants, on Organizr tabs through custom JavaScript. Utilizing this method allows for our _In Organizr_ customization to only be applied while you are within Organizr. **This will only work with tabs that are hosted on the same domain as Organizr. Subdomains do not work.** If using subdomains you must either switch to subdirectories, or install these themes using alternate methods.
 1) Navigate to Settings > Customize > Appearance > Custom JavaScript
 2) Paste in a JavaScript getScript statement for your chosen [theme](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes).
 
@@ -59,7 +59,7 @@ $.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/theme_install
     themeInstaller("Filebrowser","bbs filebrowser in organizr");
 
     // You can also use this for unlimited themes at once by simply calling themeInstaller again!
-    themeInstaller("Deluge","bbf deluge in organizr");
+    themeInstaller("Deluge","bbqs deluge in organizr");
 
     // Also has the ability to install any theme from a URL!
     themeInstaller("Sonarr","https://gilbn.github.io/theme.park/CSS/themes/sonarr/plex.css");
