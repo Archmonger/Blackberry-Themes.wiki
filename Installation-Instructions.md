@@ -59,7 +59,7 @@ $.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/theme_install
     themeInstaller("Filebrowser","bbs filebrowser in organizr");
 
     // You can also use this for unlimited themes at once by simply calling themeInstaller again!
-    themeInstaller("Deluge","bbqs deluge in organizr");
+    themeInstaller("Deluge","bbq deluge in organizr");
 
     // Also has the ability to install any theme from a URL!
     themeInstaller("Sonarr","https://gilbn.github.io/theme.park/CSS/themes/sonarr/plex.css");
