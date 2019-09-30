@@ -33,7 +33,7 @@ If you wish to see a sample Nginx server block for reference, [click here](https
 2) Paste in a stylesheet import statement for your chosen [theme](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes) at the **top** of the text box. _For example:_
    * `@import "https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Hearth/ombi_in_organizr.css";`<br/>
    * `@import "https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Vanta/ombi_in_organizr.css";`<br/>
-3) Edit your Nginx configuration to use the background fixer.
+3) Edit your Nginx configuration to use the [background fixer](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#in-organizr-background-fixer).
 ##### Example: Background Fixer for Ombi<br/>
 ```html
 proxy_set_header Accept-Encoding "";
