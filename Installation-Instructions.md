@@ -170,7 +170,7 @@ $.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/theme_replace
 	themeReplacer("Filebrowser", "bbf filebrowser in organizr", "filebrowser.css");
 
 	// Second example using a link on either categories.
-	themeRemover("Sonarr", "https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Royal/sonarr.css",
+	themeReplacer("Sonarr", "https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Royal/sonarr.css",
 		"https://gilbn.github.io/theme.park/CSS/themes/sonarr/plex.css");
 });
 ```
