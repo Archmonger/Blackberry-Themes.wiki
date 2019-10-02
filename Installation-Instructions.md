@@ -55,9 +55,8 @@ You can install themes, such as our _In Organizr_ variants, on Organizr tabs thr
 ##### Example: Blackberry Shadow for Filebrowser in Organizr _and_ Blackberry Flat for Deluge in Organizr
 ```js
 $.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/theme_installer.js', function(){
-
-    // First variable: Organizr tab name (case sensitive). 
-    // Second variable: Theme name (abbreviated).
+    // First variable: Organizr tab name (case sensitive).
+    // Second variable: Theme link or theme name (abbreviated).
     themeInstaller("Filebrowser","bbs filebrowser in organizr");
 
     // You can also use this for unlimited themes at once by simply calling themeInstaller again!
@@ -65,7 +64,6 @@ $.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/theme_install
 
     // Also has the ability to install any theme from a URL!
     themeInstaller("Sonarr","https://gilbn.github.io/theme.park/CSS/themes/sonarr/plex.css");
-
 });
 ```
 
@@ -155,6 +153,25 @@ This changes the sidenav logout button to follow your theme's icon pack. By defa
 This background fixer will automatically re-enable the background image when you open your tab outside of Organizr. In Organizr themes remove the background image in order to create a more consistent aesthetic when inside of Organizr. This becomes an issue when you also periodically view your tabs outside of Organizr. See the [in Organizr installation instructions](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#example-blackberry-flat-for-ombi-in-organizr) to see how it's used.
 
 ### [Blackberry Theme Installer](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#blackberry-theme-installer-method---for-organizr-tabs)
-Install themes on to Organizr tabs with ease! Easy to use and works with any theme, even if they are not hosted by Blackberry Themes. View our instructions [here](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#blackberry-theme-installer-method---for-organizr-tabs).<br/>
+Install themes on to Organizr tabs with ease! Simple to use and works with any theme, even if they are not hosted by Blackberry Themes. View our instructions [here](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#blackberry-theme-installer-method---for-organizr-tabs).
 
+_Note: Does not work with subdomains, only with subdirectories._
+
+### [Blackberry Theme Replacer](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#blackberry-theme-replacer)
+You no longer have to modify your Nginx subfilter in order to disable a theme then test a Blackberry Theme. Replace themes on to Organizr tabs with ease! Simple to use and works with any theme, even if they are not hosted by Blackberry Themes.
+##### Example: Removing Blackberry Shadow for Filebrowser _and_ Installing Blackberry Vanta in Organizr
+```js
+$.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/theme_replacer.js', function() {
+	// First variable: Organizr tab name (case sensitive).
+	// Second variable: Theme link or theme name (abbreviated) of theme to be installed.
+	// Third variable: CSS file link or file name of theme to be removed.
+
+	// Here we remove the currently existing Blackberry standalone filebrowser theme to install an In Organizr version
+	themeReplacer("Filebrowser", "bbf filebrowser in organizr", "filebrowser.css");
+
+	// Second example using a link on either categories.
+	themeRemover("Sonarr", "https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Royal/sonarr.css",
+		"https://gilbn.github.io/theme.park/CSS/themes/sonarr/plex.css");
+});
+```
 _Note: Does not work with subdomains, only with subdirectories._
