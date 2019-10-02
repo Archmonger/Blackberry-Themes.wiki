@@ -108,12 +108,12 @@ _Note: Make sure to have Settings > Configuration > Customization > Preset Theme
 5) Navigate to Settings > Customize > Notifications.<br/>
 6) Change type to `lzi`.<br/>
 
-_Note: Organizr Minimal Edition performs various enhancements to appeal to a minimalistic aesthetic. It is recommended to use this alongside all available Minimal Edition [Extras](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat#extras)_
+_Note: Organizr Minimal Edition performs various enhancements to appeal to a minimalistic aesthetic. It is recommended to use this alongside all available Minimal Edition [Extras](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#extras)_
 
 **_Optional:_ Suggestions for Better Visual Styling**
 * Enable `Minimal Login Screen` (Settings > Customize > Login Page).
 * Enable `Alternate Homepage Titles` (Settings > Customize > Options).
-* Consider using some [extras](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat#Extras), such as Organizr custom icons!
+* Consider using some [extras](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#extras), such as Organizr custom icons!
 * Consider following the [Organizr Suggested Configuration](https://github.com/Archmonger/Blackberry-Themes/wiki/Suggested-Organizr-Configuration).
 
 <br/>
