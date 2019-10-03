@@ -161,7 +161,7 @@ Install themes on to Organizr tabs with ease! Simple to use and works with any t
 _Note: Does not work with subdomains, only with subdirectories._
 
 ### [Blackberry Theme Replacer](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#blackberry-theme-replacer)
-You no longer have to modify your Nginx subfilter in order to disable a theme then test a Blackberry Theme. Replace themes on to Organizr tabs with ease! Simple to use and works with any theme, even if they are not hosted by Blackberry Themes.
+You no longer have to modify your Nginx subfilter in order to disable a theme to test a Blackberry Theme! Replaces existing themes on to Organizr tabs with ease. Simple to use and works with any theme, even if they are not hosted by Blackberry Themes.
 ##### Example: Removing Blackberry Shadow for Filebrowser _and_ Installing Blackberry Vanta in Organizr
 ```js
 $.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/theme_replacer.js', function() {
