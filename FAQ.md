@@ -23,12 +23,16 @@ Requests can be made through [Feathub](https://feathub.com/Archmonger/Blackberry
 A photoshop document file (PSD) is provided for users who wish to make their own icons, as opposed to requesting for an icon to be created on [Feathub](https://feathub.com/Archmonger/Blackberry-Flat). This can be found in the Blackberry Flat repository's [Extras](https://github.com/Archmonger/Blackberry-Themes/tree/master/Extras) folder.<br/>
 
 ### My subfilter is set up exactly as shown, but themes are not working!<br/>
+_Deluge:_ <br/>
+Deluge on Windows currently has issues with reverse proxies in web subdirectories (ex. mydomain.com/Deluge). It is recommended that you move Deluge to a subdomain (ex. deluge.mydomain.com) and use subfilter as demonstrated in the [installation instructions](https://github.com/Archmonger/Blackberry-Themes#non-integrated-themes). If you wish to keep deluge on your domain's subdir, you will need to copy the code found in your desired Blackberry Themes CSS file to the end of deluge's default CSS file. This can be found in `C:\Program Files (x86)\Deluge\deluge-1.3.15-py2.7.egg\deluge\ui\web\css`. <br/>
+
+_qBittorrent:_ <br/>
+qBittorrent has a Content Security Policy (CSP) that prevents style sheets from external sources. In order to fix this, you'll need to disable CSP by adding `proxy_hide_header  Content-Security-Policy;` above your subfilter statement.<br/>
+
+_Other:_ <br/>
 Users have reported that subfilter will not function while [gzip is enabled](https://til.hashrocket.com/posts/7ktzgumkmp-subfilter-proxypass-requires-no-gzip-encoding). Please confirm whether or not gzip is enabled within nginx. If so, attempt disabling gzip and refresh your nginx configuration.<br/>
 
 If you cannot seem to figure out installation, visit us on [Discord](https://discord.gg/sfjkDaM) and make a post the `#Support` channel!
-
-_Special note to Deluge users when subdir reverse proxying on a Windows host machine:_ <br/>
-Deluge on Windows currently has issues with reverse proxies in web subdirectories (ex. mydomain.com/Deluge). It is recommended that you move Deluge to a subdomain (ex. deluge.mydomain.com) and use subfilter as demonstrated in the [installation instructions](https://github.com/Archmonger/Blackberry-Themes#non-integrated-themes). If you wish to keep deluge on your domain's subdir, you will need to copy the code found in your desired Blackberry Themes CSS file to the end of deluge's default CSS file. This can be found in `C:\Program Files (x86)\Deluge\deluge-1.3.15-py2.7.egg\deluge\ui\web\css`. <br/>
 
 ### My non-subfilter related themes are not working?<br/>
 Please clear browser cache. If using Cloudflare, also clear Cloudflare cache.<br/>
