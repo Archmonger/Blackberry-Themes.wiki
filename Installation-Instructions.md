@@ -149,8 +149,8 @@ Custom icon packs for you to use as your tab image within Organizr.<br/>
 This changes the sidenav logout button to follow your theme's icon pack. By default, BBF Organizr Minimal Edition automatically deletes the sidenav logout button. This is due to the fact that a logout button is already present in the user dropdown menu. However, the sidenav logout button will be automatically re-enabled when following the instructions below.<br/>
 1) Navigate to Settings > Customize > Custom CSS.<br/>
 2) Paste in a style sheet import statement for your chosen [theme](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes) at the **top** of the text box. _For example:_<br/>
-   * `@import "https://archmonger.github.io/Blackberry-Themes/Extras/bbf_organizr_logout_button.css";`<br/>
-   * `@import "https://archmonger.github.io/Blackberry-Themes/Extras/bbs_organizr_logout_button.css";`<br/>
+   * `@import "https://archmonger.github.io/Blackberry-Themes/Extras/Logout/flat.css";`<br/>
+   * `@import "https://archmonger.github.io/Blackberry-Themes/Extras/Logout/shadow.css";`<br/>
 
 ### [In Organizr Background Fixer](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#example-blackberry-flat-for-ombi-in-organizr)
 In Organizr themes remove the background image in order to create a more consistent aesthetic when inside of Organizr. This background fixer will automatically re-enable the background image when you open your tab outside of Organizr. Not having a background becomes an issue when you also periodically view your tabs outside of Organizr. See the [in Organizr installation instructions](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#example-blackberry-flat-for-ombi-in-organizr) to see how it's installed.
