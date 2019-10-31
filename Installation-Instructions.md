@@ -19,10 +19,10 @@ sub_filter '</head>' '<link rel="stylesheet" type="text/css" href="https://archm
 sub_filter '</body>' '<script language="javascript" src="https://archmonger.github.io/Blackberry-Themes/Extras/in_organizr_background_fix.js"></script> </body>';
 sub_filter_once on;
 ```
-##### Example: Blackberry Quicksilver for Filebrowser in Organizr
+##### Example: Blackberry Abyss for Filebrowser in Organizr
 ```html
 proxy_set_header Accept-Encoding "";
-sub_filter '</head>' '<link rel="stylesheet" type="text/css" href="https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Quicksilver/filebrowser_in_organizr.css"> </head>';
+sub_filter '</head>' '<link rel="stylesheet" type="text/css" href="https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Abyss/filebrowser_in_organizr.css"> </head>';
 sub_filter '</body>' '<script language="javascript" src="https://archmonger.github.io/Blackberry-Themes/Extras/in_organizr_background_fix.js"></script> </body>';
 sub_filter_once on;
 ```
@@ -86,10 +86,10 @@ proxy_set_header Accept-Encoding "";
 sub_filter '</head>' '<link rel="stylesheet" type="text/css" href="https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/ombi.css"> </head>';
 sub_filter_once on;
 ```
-##### Example: Blackberry Quicksilver for Filebrowser
+##### Example: Blackberry Abyss for Filebrowser
 ```html
 proxy_set_header Accept-Encoding "";
-sub_filter '</head>' '<link rel="stylesheet" type="text/css" href="https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Quicksilver/filebrowser.css"> </head>';
+sub_filter '</head>' '<link rel="stylesheet" type="text/css" href="https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Abyss/filebrowser.css"> </head>';
 sub_filter_once on;
 ```
 If you wish to see a sample Nginx server block for reference, [click here](https://github.com/Archmonger/Blackberry-Themes/wiki/Sample-Nginx-Subfilter-Block).
