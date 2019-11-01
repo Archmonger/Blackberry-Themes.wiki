@@ -59,11 +59,11 @@ You can install themes, such as our _In Organizr_ variants, on Organizr tabs thr
 ```js
 $.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/theme_installer.js', function(){
     // First variable: Organizr tab name (case sensitive).
-    // Second variable: Theme link or theme name (abbreviated).
-    themeInstaller("Filebrowser","bbs filebrowser in organizr");
+    // Second variable: Theme link or theme name (case insensitive).
+    themeInstaller("Filebrowser","blackberry filebrowser in organizr");
 
     // You can also use this for unlimited themes at once by simply calling themeInstaller again!
-    themeInstaller("Deluge","bbq deluge in organizr");
+    themeInstaller("Deluge","blackberry deluge in organizr");
 
     // Also has the ability to install any theme from a URL!
     themeInstaller("Sonarr","https://gilbn.github.io/theme.park/CSS/themes/sonarr/plex.css");
@@ -166,11 +166,11 @@ Replaces existing themes on to Organizr tabs with ease. You no longer have to mo
 ```js
 $.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/theme_replacer.js', function() {
 	// First variable: Organizr tab name (case sensitive).
-	// Second variable: Theme link or theme name (abbreviated) of theme to be installed.
+	// Second variable: Theme link or theme name (case insensitive).
 	// Third variable: CSS file link or file name of theme to be removed.
 
 	// Here we remove the currently existing Blackberry standalone filebrowser theme to install an In Organizr version
-	themeReplacer("Filebrowser", "bbf filebrowser in organizr", "filebrowser.css");
+	themeReplacer("Filebrowser", "blackberry filebrowser in organizr", "filebrowser.css");
 
 	// Second example using a link on either categories.
 	themeReplacer("Sonarr", "https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Royal/sonarr.css",
