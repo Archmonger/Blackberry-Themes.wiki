@@ -166,7 +166,7 @@ Replaces existing themes on to Organizr tabs with ease. You no longer have to mo
 ```js
 $.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/theme_replacer.js', function() {
 	// First variable: Organizr tab name (case sensitive).
-	// Second variable: Theme link or theme name (case insensitive).
+	// Second variable: Theme link or theme name to install (case insensitive).
 	// Third variable: CSS file link or file name of theme to be removed.
 
 	// Here we remove the currently existing Blackberry standalone filebrowser theme to install an In Organizr version
