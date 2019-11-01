@@ -8,7 +8,7 @@
 <br/>
 
 ## Standard Installation Method - For Organizr Tabs
-### [Plex](https://www.plex.tv/), [Synclounge](https://github.com/samcm/synclounge), [Deluge](https://deluge-torrent.org/), [Jackett](https://github.com/Jackett/Jackett), [Tautulli](https://tautulli.com/), [Filebrowser](https://filebrowser.github.io/), [Sonarr](https://sonarr.tv/), [Radarr](https://radarr.video/)
+### [Plex](https://www.plex.tv/), [Synclounge](https://github.com/samcm/synclounge), [Deluge](https://deluge-torrent.org/), [Jackett](https://github.com/Jackett/Jackett), [Tautulli](https://tautulli.com/), [Filebrowser](https://filebrowser.github.io/), [Sonarr](https://sonarr.tv/), [Radarr](https://radarr.video/), [qBittorrent](https://www.qbittorrent.org/), [NZBHydra](https://github.com/theotherp/nzbhydra2)
 For services that don't allow native CSS themes you must use [Nginx](https://nginx.org/en/download.html) to run these services behind a reverse proxy, then use subfilter (http_sub_module) to inject CSS and Javascript.
 
 Navigate through the [themes](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes) directory and decide on a theme that is compatible with your web application. Look at the example block below and change `https://archmonger.github.io/Blackberry-Themes/Themes/<THEME-NAME>/<SERVICE-NAME>_in_organizr.css` to fit your selected theme.
@@ -76,7 +76,7 @@ $.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/theme_install
 <br/>
 
 ## Standard Installation Method - For Standalone Services
-### [Plex](https://www.plex.tv/), [Synclounge](https://github.com/samcm/synclounge), [Deluge](https://deluge-torrent.org/), [Jackett](https://github.com/Jackett/Jackett), [Tautulli](https://tautulli.com/), [Filebrowser](https://filebrowser.github.io/), [Sonarr](https://sonarr.tv/), [Radarr](https://radarr.video/)
+### [Plex](https://www.plex.tv/), [Synclounge](https://github.com/samcm/synclounge), [Deluge](https://deluge-torrent.org/), [Jackett](https://github.com/Jackett/Jackett), [Tautulli](https://tautulli.com/), [Filebrowser](https://filebrowser.github.io/), [Sonarr](https://sonarr.tv/), [Radarr](https://radarr.video/), [qBittorrent](https://www.qbittorrent.org/), [NZBHydra](https://github.com/theotherp/nzbhydra2)
 For services that don't allow native CSS themes you must use [Nginx](https://nginx.org/en/download.html) to run these services behind a reverse proxy, then use subfilter (http_sub_module) to inject CSS.
 
 Navigate through the [themes](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes) directory and decide on a theme that is compatible with your web application. Look at the example block below and change `https://archmonger.github.io/Blackberry-Themes/Themes/<THEME-NAME>/<SERVICE-NAME>.css` to fit your selected theme.
