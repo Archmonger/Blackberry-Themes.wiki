@@ -42,6 +42,8 @@ sub_filter_once on;
 ```
 _Note: Make sure to have Settings > Configuration > Customization > Preset Themes set to `Please Select` (disabled)._
 
+### [To install themes for Organizr, click here.](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#organizr-v2)
+
 <br/>
 <br/>
 <br/>
