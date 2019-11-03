@@ -32,7 +32,7 @@ qBittorrent has a Content Security Policy (CSP) that prevents style sheets from 
 _Other:_ <br/>
 Users have reported that subfilter will not function while [gzip is enabled](https://til.hashrocket.com/posts/7ktzgumkmp-subfilter-proxypass-requires-no-gzip-encoding). Please confirm whether or not gzip is enabled within nginx. If so, attempt disabling gzip and refresh your nginx configuration.<br/>
 
-If you cannot seem to figure out installation, visit us on [Discord](https://discord.gg/sfjkDaM) and make a post the `#Support` channel!
+If you cannot seem to figure out installation, visit us on [Discord](https://discord.gg/sfjkDaM) and make a post in the `#Support` channel!
 
 ### My non-subfilter related themes are not working?<br/>
 Please clear browser cache. If using Cloudflare, also clear Cloudflare cache.<br/>
