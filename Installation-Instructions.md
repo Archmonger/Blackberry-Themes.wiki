@@ -62,10 +62,13 @@ You can install themes, such as our _In Organizr_ variants, on Organizr tabs thr
 $.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/theme_installer.js', function(){
     // First variable: Organizr tab name (case sensitive).
     // Second variable: Theme link or theme name (case insensitive).
-    themeInstaller("Filebrowser","blackberry filebrowser in organizr");
 
-    // You can also use this for unlimited themes at once by simply calling themeInstaller again!
-    themeInstaller("Deluge","blackberry deluge in organizr");
+    // Installation of Blackberry Amethyst Filebrowser in Organizr
+    themeInstaller("Filebrowser","blackberry amethyst filebrowser in organizr");
+
+    // You can also use this for multiple themes at once!
+    // Installation of Blackberry Dreamscape Deluge
+    themeInstaller("Deluge","blackberry dreamscape deluge");
 
     // Also has the ability to install any theme from a URL!
     themeInstaller("Sonarr","https://gilbn.github.io/theme.park/CSS/themes/sonarr/plex.css");
