@@ -110,8 +110,8 @@ _Note: Make sure to have Settings > Configuration > Customization > Preset Theme
 ### [Organizr V2](https://github.com/causefx/Organizr)
 1) Navigate to Settings > Customize > Custom CSS.<br/>
 2) Paste in a stylesheet import statement for your chosen [theme](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes) at the **top** of the text box. _For example:_<br/>
-   * `@import "https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Royal/organizr.css";`<br/>
    * `@import "https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Shadow/organizr_minimal_edition.css";`<br/>
+   * `@import "https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Royal/organizr.css";`<br/>
 3) Navigate to Settings > Customize > Colors and Themes.<br/>
 4) Ensure Theme is set to `Organizr` and Style is set to `Dark`.<br/>
 5) Navigate to Settings > Customize > Notifications.<br/>
