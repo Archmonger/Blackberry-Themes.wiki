@@ -36,3 +36,8 @@ If you cannot seem to figure out installation, visit us on [Discord](https://dis
 
 ### My non-subfilter related themes are not working?<br/>
 Please clear browser cache. If using Cloudflare, also clear Cloudflare cache.<br/>
+
+### Does the Theme Installer work on LAN (without a reverse proxy)?<br/>
+Unfortunately, around the beginning of 2020 all major browsers have implemented security changes. These new security changes prevent the Theme Installer from working on LAN. I have not been able to determine a workaround.
+
+So, for now a reverse proxy is required for theme installer to work.<br/>
