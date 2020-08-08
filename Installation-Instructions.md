@@ -142,6 +142,11 @@ Removes the Organizr top navbar and pushes the refresh button and profile icon i
 1) Navigate to Settings > Customize > Custom Javascript.<br/>
 2) Paste in `$.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/organizr_minimal_edition_remove_topnav.js');`<br/>
 
+### [Organizr Minimal Edition Sidenav Button](https://github.com/Archmonger/Blackberry-Themes/blob/master/Extras/organizr_minimal_edition_sidenav_button.js)
+Replaces the "hamburger" style sidenav button with a 4-cube grid. For Organizr Minimal Edition, this will only be displayed on mobile.<br/>
+1) Navigate to Settings > Customize > Custom Javascript.<br/>
+2) Paste in `$.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/organizr_minimal_edition_sidenav_button.js');`<br/>
+
 ### [Organizr](https://github.com/causefx/Organizr) [Custom Icons](https://github.com/Archmonger/Blackberry-Themes/tree/master/Icons)
 Custom icon packs for you to use as your tab image within Organizr.<br/>
 1) Navigate to Settings > Tab Editor > Tabs.<br/>
