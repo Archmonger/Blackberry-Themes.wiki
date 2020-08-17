@@ -5,13 +5,16 @@ You can click on an install button on theme within the readme to view installati
 Images are available within the [Screenshots](https://github.com/Archmonger/Blackberry-Themes/tree/master/Screenshots) folder.<br/>
 
 ### What is "in Organizr"?<br/>
-TLDR: Normal themes are standalone. "In Organizr" themes are for use only in Organizr.<br/>
+Short Answer: Normal themes are intended to be used standalone. "In Organizr" themes are for use only in Organizr.<br/>
 
-Most themes come in a In Organizr variant, which allows them to seemlessly fit in to their corresponding Organizr theme. When using these themes together, the result is the service will appear as if it is not an iFramed web application. This is accomplished by removing logos, modifying the navbar to a smaller size, optimizing the interface for SSO usage (if the service supports SSO by Organizr), as well as other miscellaneous in-site tweaks depending on the specific service.<br/>
+Long Answer: Most themes come in a In Organizr variant, which allows them to seemlessly fit in to their corresponding Organizr theme. When using these themes together, the result is the service will appear as if it is not an iFramed web application. This is accomplished by removing logos, modifying the navbar to a smaller size, optimizing the interface for SSO usage (if the service supports SSO by Organizr), as well as other miscellaneous in-site tweaks depending on the specific service.<br/>
 
 On occasion, functionality may be removed in order to maintain visual consistency and be optimized for Organizr SSO in an iFrame. For example in the case of Ombi, this can be seen with the removal of the login screen's rotating backgrounds, smaller navbar, deletion of the loading bar, removal of the current logged in username, and removal of the log out menu.<br/>
 
 In contrast, non-"In Organizr" versions do not remove any UI elements or features, and simply focus on visually theming the page for more typical applications.<br/>
+
+### What is "Minimal Edition"?<br/>
+Our Organizr themes have a "Minimal Edition" variant which aims to make Organizr as small and unobtrusive as possible. Additionally, we have several [Extras](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#extras) which further adds minimalist features specific only to our "Minimal Edition" themes. Such as, adding sidebar tooltips, completely removing the top navbar.<br/>
 
 ### What does Blackberry Flat Plex do?<br/>
 While most Blackberry Flat themes aim to plexify the user interface, that would be irrational in the case of Blackberry Flat Plex. The focus of BBF Plex is to clean up clutter from within the Plex UI, modify the navbar to better fit BBF, and create a functional mobile site.<br/>
