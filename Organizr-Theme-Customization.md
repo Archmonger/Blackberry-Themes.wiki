@@ -40,12 +40,14 @@ Insert a CSS variable block **below** your `@import "<theme_url>"` statement in 
 ```css
 :root {
     --login-bg: url("https://archmonger.github.io/Blackberry-Themes/Resources/blur-noise.png");
-}```
+}
+```
 #### Example: Changing the login screen background to a gradient
 ```css
 :root {
     --login-bg: linear-gradient(red, yellow);
-}```
+}
+```
 
 
 
