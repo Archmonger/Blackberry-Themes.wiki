@@ -13,14 +13,14 @@ For services that don't allow native CSS themes you must use [Nginx](https://ngi
 
 Navigate through the [themes](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes) directory and decide on a theme that is compatible with your web application. Look at the example block below and change `https://archmonger.github.io/Blackberry-Themes/Themes/<THEME-NAME>/<SERVICE-NAME>_in_organizr.css` to fit your selected theme.
 ##### Example: Blackberry Flat for Ombi in Organizr
-```html
+```nginx
 proxy_set_header Accept-Encoding "";
 sub_filter '</head>' '<link rel="stylesheet" type="text/css" href="https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/ombi_in_organizr.css"> </head>';
 sub_filter '</body>' '<script language="javascript" src="https://archmonger.github.io/Blackberry-Themes/Extras/in_organizr_background_fix.js"></script> </body>';
 sub_filter_once on;
 ```
 ##### Example: Blackberry Abyss for Filebrowser in Organizr
-```html
+```nginx
 proxy_set_header Accept-Encoding "";
 sub_filter '</head>' '<link rel="stylesheet" type="text/css" href="https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Abyss/filebrowser_in_organizr.css"> </head>';
 sub_filter '</body>' '<script language="javascript" src="https://archmonger.github.io/Blackberry-Themes/Extras/in_organizr_background_fix.js"></script> </body>';
@@ -35,7 +35,7 @@ If you wish to see a sample Nginx server block for reference, [click here](https
    * `@import "https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Vanta/ombi_in_organizr.css";`<br/>
 3) Edit your Nginx configuration to use the [background fixer](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#in-organizr-background-fixer).
 ##### Example: Background Fixer for Ombi
-```html
+```nginx
 proxy_set_header Accept-Encoding "";
 sub_filter '</body>' '<script language="javascript" src="https://archmonger.github.io/Blackberry-Themes/Extras/in_organizr_background_fix.js"></script></body>';
 sub_filter_once on;
@@ -86,13 +86,13 @@ For services that don't allow native CSS themes you must use [Nginx](https://ngi
 
 Navigate through the [themes](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes) directory and decide on a theme that is compatible with your web application. Look at the example block below and change `https://archmonger.github.io/Blackberry-Themes/Themes/<THEME-NAME>/<SERVICE-NAME>.css` to fit your selected theme.
 ##### Example: Blackberry Flat for Ombi
-```html
+```nginx
 proxy_set_header Accept-Encoding "";
 sub_filter '</head>' '<link rel="stylesheet" type="text/css" href="https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/ombi.css"> </head>';
 sub_filter_once on;
 ```
 ##### Example: Blackberry Abyss for Filebrowser
-```html
+```nginx
 proxy_set_header Accept-Encoding "";
 sub_filter '</head>' '<link rel="stylesheet" type="text/css" href="https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Abyss/filebrowser.css"> </head>';
 sub_filter_once on;
@@ -198,4 +198,14 @@ $.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/icon_replacer
 	// Second variable: Name of the theme you want to test out
 	iconReplacer("Vanta", "Hearth");
 });
+```
+
+### [Improved Plex Mobile](https://github.com/Archmonger/Improved-Plex-Mobile)
+Improves the site for better plex mobile use. All Plex themes within our repository already contain the pre-requisite CSS needed for Plex mobile. However, you'll need to add a META tag to your nginx subfilter to see those results. 
+##### Example: Improved Plex Mobile with Blackberry Flat Plex
+```nginx
+proxy_set_header Accept-Encoding "";
+sub_filter '</head>' '<meta name="viewport" content="width=device-width, initial-scale=1"></meta> <link rel="stylesheet" type="text/css" href="https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/ombi_in_organizr.css"> </head>';
+sub_filter '</body>' '<script language="javascript" src="https://archmonger.github.io/Blackberry-Themes/Extras/in_organizr_background_fix.js"></script> </body>';
+sub_filter_once on;
 ```
