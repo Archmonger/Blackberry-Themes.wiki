@@ -8,39 +8,23 @@
 <br/>
 
 ## Standard Installation Method - For Organizr Tabs
-### [Plex](https://www.plex.tv/), [Synclounge](https://github.com/samcm/synclounge), [Deluge](https://deluge-torrent.org/), [Jackett](https://github.com/Jackett/Jackett), [Tautulli](https://tautulli.com/), [Filebrowser](https://filebrowser.github.io/), [Sonarr](https://sonarr.tv/), [Radarr](https://radarr.video/), [qBittorrent](https://www.qbittorrent.org/), [NZBHydra](https://github.com/theotherp/nzbhydra2)
+### [Plex](https://www.plex.tv/), [Synclounge](https://github.com/samcm/synclounge), [Deluge](https://deluge-torrent.org/), [Jackett](https://github.com/Jackett/Jackett), [Tautulli](https://tautulli.com/), [Filebrowser](https://filebrowser.github.io/), [Sonarr](https://sonarr.tv/), [Radarr](https://radarr.video/), [qBittorrent](https://www.qbittorrent.org/), [NZBHydra](https://github.com/theotherp/nzbhydra2), [Ombi](https://github.com/tidusjar/Ombi)
 For services that don't allow native CSS themes you must use [Nginx](https://nginx.org/en/download.html) to run these services behind a reverse proxy, then use subfilter (http_sub_module) to inject CSS and Javascript.
 
 Navigate through the [themes](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes) directory and decide on a theme that is compatible with your web application. Look at the example block below and change `https://archmonger.github.io/Blackberry-Themes/Themes/<THEME-NAME>/<SERVICE-NAME>_in_organizr.css` to fit your selected theme.
-##### Example: Blackberry Flat for Ombi in Organizr
+##### Example: Blackberry Flat for Synclounge in Organizr
 ```nginx
 proxy_set_header Accept-Encoding "";
-sub_filter '</head>' '<link rel="stylesheet" type="text/css" href="https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/ombi_in_organizr.css"> </head>';
-sub_filter '</body>' '<script language="javascript" src="https://archmonger.github.io/Blackberry-Themes/Extras/in_organizr_background_fix.js"></script> </body>';
+sub_filter '</body>' '<link rel="stylesheet" type="text/css" href="https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/synclounge_in_organizr.css">            </body>';
 sub_filter_once on;
 ```
 ##### Example: Blackberry Abyss for Filebrowser in Organizr
 ```nginx
 proxy_set_header Accept-Encoding "";
-sub_filter '</head>' '<link rel="stylesheet" type="text/css" href="https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Abyss/filebrowser_in_organizr.css"> </head>';
-sub_filter '</body>' '<script language="javascript" src="https://archmonger.github.io/Blackberry-Themes/Extras/in_organizr_background_fix.js"></script> </body>';
+sub_filter '</body>' '<link rel="stylesheet" type="text/css" href="https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Abyss/filebrowser_in_organizr.css">            </body>';
 sub_filter_once on;
 ```
 If you wish to see a sample Nginx server block for reference, [click here](https://github.com/Archmonger/Blackberry-Themes/wiki/Sample-Nginx-Subfilter-Block).
-
-### [Ombi](https://github.com/tidusjar/Ombi)
-1) Navigate to Settings > Configuration > Customization > Custom CSS.<br/>
-2) Paste in a stylesheet import statement for your chosen [theme](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes) at the **top** of the text box. _For example:_
-   * `@import "https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Hearth/ombi_in_organizr.css";`<br/>
-   * `@import "https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Vanta/ombi_in_organizr.css";`<br/>
-3) Edit your Nginx configuration to use the [background fixer](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#in-organizr-background-fixer).
-##### Example: Background Fixer for Ombi
-```nginx
-proxy_set_header Accept-Encoding "";
-sub_filter '</body>' '<script language="javascript" src="https://archmonger.github.io/Blackberry-Themes/Extras/in_organizr_background_fix.js"></script></body>';
-sub_filter_once on;
-```
-_Note: Make sure to have Settings > Configuration > Customization > Preset Themes set to `Please Select` (disabled)._
 
 ### [Looking for Organizr? Click here.](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#organizr-v2)
 
@@ -81,31 +65,23 @@ $.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/theme_install
 <br/>
 
 ## Standard Installation Method - For Standalone Services
-### [Plex](https://www.plex.tv/), [Synclounge](https://github.com/samcm/synclounge), [Deluge](https://deluge-torrent.org/), [Jackett](https://github.com/Jackett/Jackett), [Tautulli](https://tautulli.com/), [Filebrowser](https://filebrowser.github.io/), [Sonarr](https://sonarr.tv/), [Radarr](https://radarr.video/), [qBittorrent](https://www.qbittorrent.org/), [NZBHydra](https://github.com/theotherp/nzbhydra2)
+### [Plex](https://www.plex.tv/), [Synclounge](https://github.com/samcm/synclounge), [Deluge](https://deluge-torrent.org/), [Jackett](https://github.com/Jackett/Jackett), [Tautulli](https://tautulli.com/), [Filebrowser](https://filebrowser.github.io/), [Sonarr](https://sonarr.tv/), [Radarr](https://radarr.video/), [qBittorrent](https://www.qbittorrent.org/), [NZBHydra](https://github.com/theotherp/nzbhydra2), [Ombi](https://github.com/tidusjar/Ombi)
 For services that don't allow native CSS themes you must use [Nginx](https://nginx.org/en/download.html) to run these services behind a reverse proxy, then use subfilter (http_sub_module) to inject CSS.
 
 Navigate through the [themes](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes) directory and decide on a theme that is compatible with your web application. Look at the example block below and change `https://archmonger.github.io/Blackberry-Themes/Themes/<THEME-NAME>/<SERVICE-NAME>.css` to fit your selected theme.
-##### Example: Blackberry Flat for Ombi
+##### Example: Blackberry Flat for Ombi Standalone
 ```nginx
 proxy_set_header Accept-Encoding "";
-sub_filter '</head>' '<link rel="stylesheet" type="text/css" href="https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/ombi.css"> </head>';
+sub_filter '</body>' '<link rel="stylesheet" type="text/css" href="https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/ombi.css">            </body>';
 sub_filter_once on;
 ```
-##### Example: Blackberry Abyss for Filebrowser
+##### Example: Blackberry Abyss for Filebrowser Standalone
 ```nginx
 proxy_set_header Accept-Encoding "";
-sub_filter '</head>' '<link rel="stylesheet" type="text/css" href="https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Abyss/filebrowser.css"> </head>';
+sub_filter '</body>' '<link rel="stylesheet" type="text/css" href="https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Abyss/filebrowser.css">            </body>';
 sub_filter_once on;
 ```
 If you wish to see a sample Nginx server block for reference, [click here](https://github.com/Archmonger/Blackberry-Themes/wiki/Sample-Nginx-Subfilter-Block).
-
-### [Ombi](https://github.com/tidusjar/Ombi)
-1) Navigate to Settings > Configuration > Customization > Custom CSS.<br/>
-2) Paste in a stylesheet import statement for your chosen [theme](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes) at the **top** of the text box. _For example:_
-   * `@import "https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Hearth/ombi.css";`<br/>
-   * `@import "https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Vanta/ombi.css";`<br/>
-
-_Note: Make sure to have Settings > Configuration > Customization > Preset Themes set to `Please Select` (disabled)._
 
 ### [Organizr V2](https://github.com/causefx/Organizr)
 1) Navigate to Settings > Customize > Custom CSS.<br/>
@@ -163,7 +139,13 @@ This changes the sidenav logout button to follow your theme's icon pack. By defa
    * `@import "https://archmonger.github.io/Blackberry-Themes/Extras/Logout/shadow.css";`<br/>
 
 ### [In Organizr Background Fixer](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#example-blackberry-flat-for-ombi-in-organizr)
-In Organizr themes remove the background image in order to create a more consistent aesthetic when inside of Organizr. This background fixer will automatically re-enable the background image when you open your tab outside of Organizr. Not having a background becomes an issue when you also periodically view your tabs outside of Organizr. The background fixer javascript needs to be added on every tab via subfilter. See the [in Organizr installation instructions](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#example-blackberry-flat-for-ombi-in-organizr) to see how it's installed.
+In Organizr themes remove the background image in order to create a more consistent aesthetic when inside of Organizr. This background fixer will automatically re-enable the background image when you open your tab outside of Organizr. 
+##### Example: Adding the Background Fixer to Blackberry Flat Tautulli in Organizr
+```nginx
+proxy_set_header Accept-Encoding "";
+sub_filter '</body>' '<script language="javascript" src="https://archmonger.github.io/Blackberry-Themes/Extras/in_organizr_background_fix.js"></script>            <link rel="stylesheet" type="text/css" href="https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/tautulli_in_organizr.css">            </body>';
+sub_filter_once on;
+```
 
 ### [Blackberry Theme Installer](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#blackberry-theme-installer-method---for-organizr-tabs)
 Install themes on to Organizr tabs with ease! Simple to use and works with any theme, even if they are not hosted by Blackberry Themes. View our instructions [here](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#blackberry-theme-installer-method---for-organizr-tabs).
@@ -205,7 +187,6 @@ Improves the site for better plex mobile use. All Plex themes within our reposit
 ##### Example: Improved Plex Mobile with Blackberry Flat Plex
 ```nginx
 proxy_set_header Accept-Encoding "";
-sub_filter '</head>' '<meta name="viewport" content="width=device-width, initial-scale=1"></meta> <link rel="stylesheet" type="text/css" href="https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/ombi_in_organizr.css"> </head>';
-sub_filter '</body>' '<script language="javascript" src="https://archmonger.github.io/Blackberry-Themes/Extras/in_organizr_background_fix.js"></script> </body>';
+sub_filter '</body>' '<meta name="viewport" content="width=device-width, initial-scale=1"></meta>           <link rel="stylesheet" type="text/css" href="https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/plex_in_organizr.css">            </body>';
 sub_filter_once on;
 ```
