@@ -107,6 +107,7 @@ _Note: Organizr Minimal Edition performs various enhancements to appeal to a min
 <br/>
 
 ## Extras
+_DISCLAIMER: Many of these extras use JavaScript directly from this repository. If you do not feel comfortable trusting this repository to not contain malicious changes, you have several options. For example, you can fork this repository, enable Github Pages, and change the subfilter links to your fork. Alternatively, you can self host our files on your webserver._
 
 ### [Organizr Minimal Edition Tooltips](https://github.com/Archmonger/Blackberry-Themes/blob/master/Extras/organizr_minimal_edition_tooltips.js)
 Adds tooltips on hover to the Organizr sidenav. Organizr Minimal Edition themes automatically prevents the sidenav from expanding on hover. In order to see tab names, it is recommended you follow these steps. This **must** be used with an Organizr Minimal Edition theme.<br/>
