@@ -1,6 +1,6 @@
 All Blackberry themes have several primary variables that can be modified from within Organizr. These variables relate to the **navbar**, **sidebar**, and **webpage background**.
 
-Insert a CSS variable block **below** your `@import "<theme_url>"` statement in your custom CSS tab. You can copy, paste, and modify one of the sample blocks in this article to get you started!
+Insert a CSS variable block **below** your everything in your custom CSS tab. You can copy, paste, and modify one of the sample blocks in this article to get you started!
 
 
 
