@@ -8,21 +8,21 @@ Insert a CSS variable block **below** your `@import "<theme_url>"` statement in 
 <br/>
 
 ### Webpage Background
-#### Example: Using a custom image as a background.
+##### Example: Using a custom image as a background.
 ```css
 :root {
   --bg-light: url("https://images.unsplash.com/photo-1542080255-e564af7ae266?ixlib=rb-1.2.1");
   --bg-dark: var(--bg-light);
 }
 ```
-#### Example: Using a custom image as a background and dimming the image by 50%.
+##### Example: Using a custom image as a background and dimming the image by 50%.
 ```css
 :root {
   --bg-light: linear-gradient(rgba(0,0,0, 0.5), rgba(0,0,0, 0.5)), url("https://images.unsplash.com/photo-1542080255-e564af7ae266?ixlib=rb-1.2.1");
   --bg-dark: var(--bg-light);
 }
 ```
-#### Example: Using a custom image as a background and dimming the image by 50% only in the Organizr settings menu.
+##### Example: Using a custom image as a background and dimming the image by 50% only in the Organizr settings menu.
 ```css
 :root {
   --bg-light: url("https://images.unsplash.com/photo-1542080255-e564af7ae266?ixlib=rb-1.2.1");
@@ -36,13 +36,13 @@ Insert a CSS variable block **below** your `@import "<theme_url>"` statement in 
 <br/>
 
 ### Organizr Login Screen Background
-#### Example: Changing the login screen background to an image
+##### Example: Changing the login screen background to an image
 ```css
 :root {
     --login-bg: url("https://archmonger.github.io/Blackberry-Themes/Resources/blur-noise.png");
 }
 ```
-#### Example: Changing the login screen background to a gradient
+##### Example: Changing the login screen background to a gradient
 ```css
 :root {
     --login-bg: linear-gradient(red, yellow);
@@ -55,13 +55,13 @@ Insert a CSS variable block **below** your `@import "<theme_url>"` statement in 
 <br/>
 
 ### Sidebar Background
-#### Example: Changing the sidebar background to pink
+##### Example: Changing the sidebar background to pink
 ```css
 :root {
   --sidenav-bg: pink;
 }
 ```
-#### Example: Changing the sidebar background to an image, then adding a red to black tint on top
+##### Example: Changing the sidebar background to an image, then adding a red to black tint on top
 ```css
 :root {
   --sidenav-bg: url(https://images.unsplash.com/photo-1542080255-e564af7ae266?ixlib=rb-1.2.1);
@@ -75,7 +75,7 @@ Insert a CSS variable block **below** your `@import "<theme_url>"` statement in 
 <br/>
 
 ### Navbar Background
-#### Changing the navbar color to orange
+##### Changing the navbar color to orange
 ```css
 :root {
   --navbar-color: orange;
@@ -88,7 +88,7 @@ Insert a CSS variable block **below** your `@import "<theme_url>"` statement in 
 <br/>
 
 ### Multiple Variables
-#### Example: Changing the sidebar background to black and the webpage background to red.
+##### Example: Changing the sidebar background to black and the webpage background to red.
 ```css
 :root {
   --bg-light: red;
@@ -96,7 +96,7 @@ Insert a CSS variable block **below** your `@import "<theme_url>"` statement in 
   --sidenav-bg: black;
 }
 ```
-#### Example: Blackberry Shadow Variables
+##### Example: Blackberry Shadow Variables
 _Note: Fallback variables are used in the event that the browser was unable to render the original image._
 ```css
 :root {
