@@ -184,7 +184,9 @@ Custom icon packs for you to use as your tab image within Organizr.<br/>
 
 ### [Organizr Stylized Sidenav Logout Button](https://github.com/Archmonger/Blackberry-Themes/blob/master/Extras/bbf_organizr_logout_button.css)
 
-This changes the sidenav logout button to follow your theme's icon pack. By default, BBF Organizr Minimal Edition automatically deletes the sidenav logout button. This is due to the fact that a logout button is already present in the user dropdown menu. However, the sidenav logout button will be automatically re-enabled when following the instructions below.<br/>
+Within our standard themes, this changes the sidenav logout button to follow your theme's icon pack.
+
+Minimal Edition themes automatically deletes the sidenav logout button. This is due to the fact that a logout button is already present in the user dropdown menu. However, the sidenav logout button will be automatically re-enabled when following the instructions below.<br/>
 
 1. Navigate to Settings > Customize > Custom CSS.<br/>
 2. Paste in a style sheet import statement for your chosen [theme](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes) at the **top** of the text box. _For example:_<br/>
