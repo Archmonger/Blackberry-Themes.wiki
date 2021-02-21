@@ -172,16 +172,6 @@ Replaces the "hamburger" style sidenav button with a 4-cube grid. When using Org
 1. Navigate to Settings > Customize > Custom Javascript.<br/>
 2. Paste in `$.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/organizr_minimal_edition_sidenav_button.js');`<br/>
 
-### [Organizr](https://github.com/causefx/Organizr) [Custom Icons](https://github.com/Archmonger/Blackberry-Themes/tree/master/Icons)
-
-Custom icon packs for you to use as your tab image within Organizr.<br/>
-
-1. Navigate to Settings > Tab Editor > Tabs.<br/>
-2. On each individual tab, click `Edit`.<br/>
-3. For `Tab Image`, paste in a link to the theme and icon you choose. A list of icons is available within each [theme's](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes) individual `Icons` folder. _For example:_<br/>
-   - `https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Royal/Icons/tautulli.png`<br/>
-   - `https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/Icons/ombi.png`<br/>
-
 ### [Organizr Stylized Sidenav Logout Button](https://github.com/Archmonger/Blackberry-Themes/blob/master/Extras/bbf_organizr_logout_button.css)
 
 Within our standard themes, this changes the sidenav logout button to follow your theme's icon pack.
@@ -192,6 +182,17 @@ Minimal Edition themes automatically deletes the sidenav logout button. This is 
 2. Paste in a style sheet import statement for your chosen [theme](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes) at the **top** of the text box. _For example:_<br/>
    - `@import "https://archmonger.github.io/Blackberry-Themes/Extras/Logout/flat.css";`<br/>
    - `@import "https://archmonger.github.io/Blackberry-Themes/Extras/Logout/shadow.css";`<br/>
+
+### [Organizr](https://github.com/causefx/Organizr) [Custom Icons](https://github.com/Archmonger/Blackberry-Themes/tree/master/Icons)
+
+Custom icon packs for you to use as your tab image within Organizr.<br/>
+
+1. Navigate to Settings > Tab Editor > Tabs.<br/>
+2. On each individual tab, click `Edit`.<br/>
+3. For `Tab Image`, paste in a link to the theme and icon you choose. A list of icons is available within each [theme's](https://github.com/Archmonger/Blackberry-Themes/tree/master/Themes) individual `Icons` folder. _For example:_<br/>
+   - `https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Royal/Icons/tautulli.png`<br/>
+   - `https://archmonger.github.io/Blackberry-Themes/Themes/Blackberry-Flat/Icons/ombi.png`<br/>
+
 
 ### [In Organizr Background Fixer](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#example-blackberry-flat-for-ombi-in-organizr)
 
