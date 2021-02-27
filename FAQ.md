@@ -1,5 +1,5 @@
 ### How do I use Blackberry Themes?<br/>
-You can click on an install button on theme within the readme to view installation instructions, which will lead you to the corresponding Wiki page. For example, installation instructions for Blackberry Flat can be found [here](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions:-Blackberry-Flat).
+You can click on an install button on theme within the readme to view installation instructions, which will lead you to the corresponding Wiki page. Installation instructions can be found [here](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions).
 
 ### Where are the screenshots?<br/>
 Images are available within the [Screenshots](https://github.com/Archmonger/Blackberry-Themes/tree/master/Screenshots) folder.<br/>
@@ -16,14 +16,14 @@ In contrast, non-"In Organizr" versions do not remove any UI elements or feature
 ### What is "Minimal Edition"?<br/>
 Our Organizr themes have a "Minimal Edition" variant which aims to make Organizr as small and unobtrusive as possible. Additionally, we have several [Extras](https://github.com/Archmonger/Blackberry-Themes/wiki/Installation-Instructions#extras) which further adds minimalist features specific only to our "Minimal Edition" themes. Such as, adding sidebar tooltips, completely removing the top navbar.<br/>
 
-### What does Blackberry Flat Plex do?<br/>
-While most Blackberry Flat themes aim to plexify the user interface, that would be irrational in the case of Blackberry Flat Plex. The focus of BBF Plex is to clean up clutter from within the Plex UI, modify the navbar to better fit BBF, and create a functional mobile site.<br/>
+### What does the Plex theme do?<br/>
+While most themes aim to plexify the user interface, that would be irrational in the case of Plex. The focus of the Plex theme is to clean up clutter from within the Plex UI, modify the navbar to better fit our other themes, and create a functional mobile site.<br/>
 
 ### Where can I make theme and icon requests?<br/>
 Requests can be made through [Feathub](https://feathub.com/Archmonger/Blackberry-Themes)! <br/>
 
-### Can I make my own BBF icons for Organizr?<br/>
-A photoshop document file (PSD) is provided for users who wish to make their own icons, as opposed to requesting for an icon to be created on [Feathub](https://feathub.com/Archmonger/Blackberry-Flat). This can be found in the Blackberry Flat repository's [Extras](https://github.com/Archmonger/Blackberry-Themes/tree/master/Extras) folder.<br/>
+### Can I make my own icons for Organizr?<br/>
+A photoshop document file (PSD) is provided for users who wish to make their own icons, as opposed to requesting for an icon to be created on [Feathub](https://feathub.com/Archmonger/Blackberry-Themes). This can be found in the repository's [Extras](https://github.com/Archmonger/Blackberry-Themes/tree/master/Extras) folder.<br/>
 
 ### My subfilter is set up exactly as shown, but themes are not working!<br/>
 _Deluge:_ <br/>
